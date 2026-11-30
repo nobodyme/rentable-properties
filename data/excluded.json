@@ -12,6 +12,10 @@
     {
       "id": "magicbricks-8ed2d62496",
       "reason": "Labelled 'The Island' on that locality's shared pin, but the listing's own address is Alwarpet, at the far edge of the zone (2026-11-13)."
+    },
+    {
+      "id": "nobroker-d0bbfe881f",
+      "reason": "Pinned in Triplicane, but its title and full address say Villivakkam (600049), at the edge of the zone (2026-11-30)."
     }
   ]
 }
