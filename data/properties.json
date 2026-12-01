@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "origin": {
     "name": "Stanley Medical College Hospital, Old Jail Rd, Royapuram",
     "lat": 13.1058,
@@ -55,7 +55,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-27",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -91,7 +91,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fb1827bc1000a017bc113e0090505/8a9fb1827bc1000a017bc113e0090505_59440_156373_medium.jpg",
       "photo_count": 2,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -127,7 +127,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f9d82772d4f2b01772dac63b616e5/8a9f9d82772d4f2b01772dac63b616e5_20274_569835_medium.jpg",
       "photo_count": 5,
       "first_seen": "2026-11-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -163,44 +163,8 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-24",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
-    },
-    {
-      "id": "nobroker-fda8b32c1b",
-      "status": "active",
-      "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-muthamizh-nagar-chennai-for-rs-15000/8a9fe18383acc0410183ad5305076760/detail",
-      "title": "2 BHK House for Rent  In Muthamizh Nagar",
-      "type": "independent-house",
-      "bhk": 2,
-      "rent": 15000,
-      "maintenance": null,
-      "deposit": 100000,
-      "locality": "Tondiarpet",
-      "address": "Independent House, Bharathi Nagar  near muthukumaran college, Muthamizh Nagar, chennai",
-      "lat": 13.123385,
-      "lon": 80.292233,
-      "location_precision": "listing",
-      "road_km": 3.0,
-      "minutes_peak": 12,
-      "minutes_morning": 10,
-      "area_sqft": 1000,
-      "furnishing": "unfurnished",
-      "parking": "car+bike",
-      "available_from": "immediate",
-      "posted_on": "2026-10-14",
-      "posted_at": "2026-10-14T18:40+05:30",
-      "posted_by": "owner",
-      "floor": "1 of 1",
-      "bathrooms": 2,
-      "preferred_tenants": "any",
-      "notes": "No lift · 5 yrs old · South facing",
-      "photo": "https://assets.nobroker.in/images/8a9fe18383acc0410183ad5305076760/8a9fe18383acc0410183ad5305076760_24077_762173_medium.jpg",
-      "photo_count": 1,
-      "first_seen": "2026-10-15",
-      "last_checked": "2026-11-29",
-      "missed_sweeps": 1
     },
     {
       "id": "nobroker-440594e9d7",
@@ -235,7 +199,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fa28596d25a9e0196d27134be0757/8a9fa28596d25a9e0196d27134be0757_25458_425629_medium.jpg",
       "photo_count": 3,
       "first_seen": "2026-10-24",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -271,7 +235,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-10-31",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -307,19 +271,19 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-10-28",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
       "id": "nobroker-95aea27668",
       "status": "active",
       "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-21-123-pulianthope-high-road-near-axis-bank-atm-opposite-to-saravana-medicals-pattalam-pulianthope-chennai-tamil-nadu-600012-india-chennai-for-rs-24000/ff8081815e2e5c6d015e2e88d17c0d18/detail",
+      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-21-123-pulianthope-high-road-near-axis-bank-atm-opposite-to-saravana-medicals-pattalam-pulianthope-chennai-tamil-nadu-600012-india-chennai-for-rs-23000/ff8081815e2e5c6d015e2e88d17c0d18/detail",
       "title": "2 BHK House for Rent  In 21123, Pulianthope High Road, Near Axis Bank Atm, Opposite To Saravana Medicals, Pattalam, Pulianthope, Chennai, Tamil Nadu 600012, India",
       "type": "independent-house",
       "bhk": 2,
-      "rent": 24000,
-      "maintenance": 1000,
+      "rent": 23000,
+      "maintenance": null,
       "deposit": 240000,
       "locality": "Pulianthope",
       "address": "Independent House, pulianthope high road, 21/123, Pulianthope High Road, near Axis Bank ATM, opposite to Saravana Medicals, Pattalam, Pulianthope, Chennai, Tamil Nadu 600012, India, chennai",
@@ -341,9 +305,9 @@
       "preferred_tenants": null,
       "notes": "Rent negotiable · Maintenance included · No lift · 10 yrs old · East facing",
       "photo": "https://assets.nobroker.in/images/ff8081815e2e5c6d015e2e88d17c0d18/ff8081815e2e5c6d015e2e88d17c0d18_13197_662952_medium.jpg",
-      "photo_count": 17,
+      "photo_count": 25,
       "first_seen": "2026-11-24",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -379,7 +343,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b084a1aeeb5d01a1af3f54f420eb/8aa9b084a1aeeb5d01a1af3f54f420eb_29333_858201_medium.jpg",
       "photo_count": 6,
       "first_seen": "2026-11-07",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -415,7 +379,43 @@
       "photo": "https://assets.nobroker.in/images/8aa9a3769e73421b019e7356c41806e4/8aa9a3769e73421b019e7356c41806e4_32162_37624_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
+      "missed_sweeps": 0
+    },
+    {
+      "id": "magicbricks-804a1a25bf",
+      "status": "active",
+      "source": "magicbricks",
+      "source_url": "https://www.magicbricks.com/propertyDetails/2-BHK-780-Sq-ft-Builder-Floor-Apartment-FOR-Rent-Thiruvika-Nagar-in-Chennai&id=4d423530353132383934",
+      "title": "2BHK Builder Floor Apartment for Rent in Thiruvika Nagar",
+      "type": "independent-floor",
+      "bhk": 2,
+      "rent": 8300,
+      "maintenance": null,
+      "deposit": 80000,
+      "locality": "Thiruvika Nagar",
+      "address": "13A, SRINIVASA NAGAR, PONNIAMMANMEDU",
+      "lat": 13.1051486883507,
+      "lon": 80.2641052384376,
+      "location_precision": "listing",
+      "road_km": 4.0,
+      "minutes_peak": 16,
+      "minutes_morning": 13,
+      "area_sqft": 780,
+      "furnishing": "unfurnished",
+      "parking": "car",
+      "available_from": "immediate",
+      "posted_on": null,
+      "posted_at": "2026-11-30T16:13+05:30",
+      "posted_by": "owner",
+      "floor": "Ground of 1",
+      "bathrooms": 1,
+      "preferred_tenants": "any",
+      "notes": "Car parking: 1 Open",
+      "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAmzVO-dQ9dc14K3hR3A_59BvkUicENmpp/Photo_h470_w1080/50512894_1_hatsAppImage2020-11-07at10.40.46AM_470_1080.jpeg",
+      "photo_count": 10,
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -451,7 +451,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnjVE88E9dck_PCoLc298UeEWNV8RC2hY/Photo_h470_w1080/82068249_3_PropertyImage812-1409445465471_470_1080.jpg",
       "photo_count": 7,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -477,8 +477,8 @@
       "furnishing": "fully-furnished",
       "parking": "car",
       "available_from": "immediate",
-      "posted_on": "2026-11-11",
-      "posted_at": "2026-11-11T05:03+05:30",
+      "posted_on": null,
+      "posted_at": "2026-12-01T05:03+05:30",
       "posted_by": "owner",
       "floor": "22 of 23",
       "bathrooms": 3,
@@ -487,7 +487,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVB48U9d8sabKbEaGwLufy3u1cCklrT/Photo_h470_w1080/86139011_3_PropertyImage1788153883573_470_1080.jpg",
       "photo_count": 20,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -523,7 +523,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b88d9f0723ad019f07f246595c78/8aa9b88d9f0723ad019f07f246595c78_7067_422639_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -549,7 +549,7 @@
       "furnishing": "fully-furnished",
       "parking": "car",
       "available_from": "immediate",
-      "posted_on": null,
+      "posted_on": "2026-11-29",
       "posted_at": "2026-11-29T05:15+05:30",
       "posted_by": "agent",
       "floor": "23 of 23",
@@ -559,7 +559,43 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-27",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
+      "missed_sweeps": 0
+    },
+    {
+      "id": "nobroker-dacbf7292e",
+      "status": "active",
+      "source": "nobroker",
+      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-choolai-chennai-for-rs-30000/8aa9b031a024bde801a024f1cb01172a/detail",
+      "title": "2 BHK House for Rent  In Choolai",
+      "type": "independent-house",
+      "bhk": 2,
+      "rent": 30000,
+      "maintenance": 1000,
+      "deposit": 330000,
+      "locality": "Choolai",
+      "address": "Independent House, Tiru Narayana Guru Road,  near Choolai Post Office, Choolai, chennai",
+      "lat": 13.090030567216349,
+      "lon": 80.26502466616849,
+      "location_precision": "listing",
+      "road_km": 4.2,
+      "minutes_peak": 17,
+      "minutes_morning": 14,
+      "area_sqft": 854,
+      "furnishing": "semi-furnished",
+      "parking": "car+bike",
+      "available_from": "immediate",
+      "posted_on": "2026-11-30",
+      "posted_at": "2026-11-30T15:01+05:30",
+      "posted_by": "owner",
+      "floor": "Ground of 2",
+      "bathrooms": 2,
+      "preferred_tenants": "family",
+      "notes": "Maintenance included · Lift · 3 yrs old · North facing",
+      "photo": "https://assets.nobroker.in/images/8aa9b031a024bde801a024f1cb01172a/8aa9b031a024bde801a024f1cb01172a_54881_115794_medium.jpg",
+      "photo_count": 9,
+      "first_seen": "2026-10-12",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -595,7 +631,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-04",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -631,7 +667,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9ab47a1d4af0e01a1d4c4249a0b05/8aa9ab47a1d4af0e01a1d4c4249a0b05_37626_511753_medium.jpg",
       "photo_count": 5,
       "first_seen": "2026-11-14",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -667,7 +703,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f8484984fd84c01984fe4370304e2/8a9f8484984fd84c01984fe4370304e2_11895_527210_medium.jpg",
       "photo_count": 7,
       "first_seen": "2026-11-15",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -703,7 +739,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9bd84a00dc88a01a00df63631133e/8aa9bd84a00dc88a01a00df63631133e_95139_794764_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -739,7 +775,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-07",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -775,7 +811,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b784a1e346f801a1e34cac26026a/8aa9b784a1e346f801a1e34cac26026a_62668_enhance_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-11-17",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -811,7 +847,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f02838a0214ef018a024c446a2b9f/8a9f02838a0214ef018a024c446a2b9f_54727_872494_medium.jpg",
       "photo_count": 6,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -847,7 +883,7 @@
       "photo": "https://apollo.olx.in/v1/files/5a1ynjntozri2-IN/image;s=480x360",
       "photo_count": 3,
       "first_seen": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -859,7 +895,7 @@
       "type": "apartment",
       "bhk": 2,
       "rent": 34000,
-      "maintenance": null,
+      "maintenance": 1700,
       "deposit": 340000,
       "locality": "Periyamet",
       "address": "St Paul's hr sec school, Periamet, Vepery, Chennai, Tamil Nadu 600007, India, Vepery, chennai",
@@ -871,7 +907,7 @@
       "minutes_morning": 17,
       "area_sqft": 858,
       "furnishing": "unfurnished",
-      "parking": "car+bike",
+      "parking": "car",
       "available_from": "immediate",
       "posted_on": "2026-10-28",
       "posted_at": "2026-10-28T16:00+05:30",
@@ -879,11 +915,11 @@
       "floor": "4 of 4",
       "bathrooms": 2,
       "preferred_tenants": "family",
-      "notes": "Lift · 5 yrs old",
+      "notes": "Maintenance included · Lift · 5 yrs old",
       "photo": "https://assets.nobroker.in/images/8aa9ac84a18091f001a1815857997c6a/8aa9ac84a18091f001a1815857997c6a_25057_73246_medium.jpg",
       "photo_count": 5,
       "first_seen": "2026-10-29",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -919,22 +955,22 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-02",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
       "id": "nobroker-964e160af0",
       "status": "active",
       "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-perambur-chennai-for-rs-15000/8a9f8b8277b9eae50177b9f8706b0589/detail",
-      "title": "2 BHK House for Rent  In Perambur",
+      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-7-wealth-street-chennai-for-rs-15000/8a9f8b8277b9eae50177b9f8706b0589/detail",
+      "title": "2 BHK House for Rent  In 7 Wealth Street",
       "type": "independent-house",
       "bhk": 2,
       "rent": 15000,
       "maintenance": null,
       "deposit": 150000,
       "locality": "Perambur",
-      "address": "Independent House, B. B. Road,Near Sree Venkatesa Perumal Temple, Perambur, chennai",
+      "address": "Independent House, 19/2,muthusa street, 7 wealth near murugan theatre, 7 wealth street, chennai",
       "lat": 13.112309626135069,
       "lon": 80.25252975029716,
       "location_precision": "listing",
@@ -955,7 +991,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f8b8277b9eae50177b9f8706b0589/8a9f8b8277b9eae50177b9f8706b0589_680917_652277_medium.jpg",
       "photo_count": 11,
       "first_seen": "2026-10-18",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -991,7 +1027,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f8082819ed29e01819eeb910e13d6/8a9f8082819ed29e01819eeb910e13d6_77732_435661_medium.jpg",
       "photo_count": 2,
       "first_seen": "2026-11-27",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1027,7 +1063,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fbd838a646857018a649081611e6d/8a9fbd838a646857018a649081611e6d_13804_458799_medium.jpg",
       "photo_count": 5,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1063,7 +1099,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f9f82785ab0ed01785b40337a200e/8a9f9f82785ab0ed01785b40337a200e_99708_487971_medium.jpg",
       "photo_count": 17,
       "first_seen": "2026-10-25",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1099,7 +1135,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-10-29",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1135,7 +1171,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fb682802b642701802bcd361c431f/8a9fb682802b642701802bcd361c431f_23233_117314_medium.jpg",
       "photo_count": 24,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1171,7 +1207,7 @@
       "photo": "https://apollo.olx.in/v1/files/oxvqf5boex6i2-IN/image;s=480x360",
       "photo_count": 1,
       "first_seen": "2026-11-05",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1207,7 +1243,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f8c4390e469fc0190e4d69f9a3178/8a9f8c4390e469fc0190e4d69f9a3178_56826_970208_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-11-16",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1243,7 +1279,7 @@
       "photo": "https://assets.nobroker.in/images/ff8081815aa7d73a015aa8793c675128/ff8081815aa7d73a015aa8793c675128_99863_250108_medium.jpg",
       "photo_count": 5,
       "first_seen": "2026-11-13",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1279,7 +1315,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-23",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1315,7 +1351,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVP9dY9dMKCM6_z2Bgq8V9URB-mRkDJ/Photo_h470_w1080/86833437_5_all_470_1080.jpg",
       "photo_count": 6,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1351,7 +1387,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9a4e5a1737b4c01a1744a7ba25417/8aa9a4e5a1737b4c01a1744a7ba25417_96658_242961_medium.jpg",
       "photo_count": 8,
       "first_seen": "2026-10-26",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1387,7 +1423,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b6e5a0a0561301a0a300b25f0145/8aa9b6e5a0a0561301a0a300b25f0145_5524_936565_medium.jpg",
       "photo_count": 11,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1412,7 +1448,7 @@
       "area_sqft": 1098,
       "furnishing": "semi-furnished",
       "parking": "car+bike",
-      "available_from": "2026-12-01",
+      "available_from": "immediate",
       "posted_on": "2026-11-12",
       "posted_at": "2026-11-12T10:57+05:30",
       "posted_by": "owner",
@@ -1423,7 +1459,7 @@
       "photo": "https://assets.nobroker.in/images/8a9ffb838a684559018a69794ecf440f/8a9ffb838a684559018a69794ecf440f_81260_571495_medium.jpg",
       "photo_count": 8,
       "first_seen": "2026-11-05",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1459,7 +1495,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnjVN99s9dM7EIGECxymwMCdvta7lDycW/Photo_h470_w1080/79246533_1_hatsAppImage20250504at17.45.042_470_1080.jpeg",
       "photo_count": 11,
       "first_seen": "2026-11-13",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1495,7 +1531,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9cdc39df1e7dd019df2b830e86026/8aa9cdc39df1e7dd019df2b830e86026_77788_626461_medium.jpg",
       "photo_count": 14,
       "first_seen": "2026-11-18",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1531,7 +1567,79 @@
       "photo": "https://assets.nobroker.in/images/8aa9afa9a1f9601201a1fbe086bb75d4/8aa9afa9a1f9601201a1fbe086bb75d4_79184_289783_medium.jpg",
       "photo_count": 30,
       "first_seen": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
+      "missed_sweeps": 0
+    },
+    {
+      "id": "nobroker-5c97ee76b8",
+      "status": "active",
+      "source": "nobroker",
+      "source_url": "https://www.nobroker.in/property/3-bhk-apartment-for-rent-in-jamalia-chennai-for-rs-65000/8aa9a274a22cdfba01a22d810eaa4857/detail",
+      "title": "3 BHK Flat In Akshaya Vriksha for Rent  In Jamalia",
+      "type": "apartment",
+      "bhk": 3,
+      "rent": 65000,
+      "maintenance": 5000,
+      "deposit": 200000,
+      "locality": "Jamalia",
+      "address": "Akshaya Vriksha, flat 302, door 47, first main road, Indira Nagar, Chennai-600020",
+      "lat": 13.1064,
+      "lon": 80.24935,
+      "location_precision": "locality",
+      "road_km": 5.4,
+      "minutes_peak": 22,
+      "minutes_morning": 18,
+      "area_sqft": 1345,
+      "furnishing": "unfurnished",
+      "parking": "car+bike",
+      "available_from": "2027-01-01",
+      "posted_on": "2026-11-30",
+      "posted_at": "2026-11-30T23:45+05:30",
+      "posted_by": "owner",
+      "floor": "3 of 5",
+      "bathrooms": 3,
+      "preferred_tenants": null,
+      "notes": "Rent negotiable · Maintenance included · Lift · 0 yrs old · North-East facing · Location approximate (locality only)",
+      "photo": "https://assets.nobroker.in/images/8aa9a274a22cdfba01a22d810eaa4857/8aa9a274a22cdfba01a22d810eaa4857_94403_19781_medium.jpg",
+      "photo_count": 1,
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "missed_sweeps": 0
+    },
+    {
+      "id": "olx-edb99e4fec",
+      "status": "active",
+      "source": "olx",
+      "source_url": "https://www.olx.in/item/for-rent-houses-apartments-c1723-2-bhk-flats-apartments-858-sq-ft-in-vepery-chennai-iid-1863043975",
+      "title": "4th Floor 2BHK Apartment for Rent in MERIT REGENCY",
+      "type": "apartment",
+      "bhk": 2,
+      "rent": 34000,
+      "maintenance": 1700,
+      "deposit": null,
+      "locality": "Vepery",
+      "address": null,
+      "lat": 13.085,
+      "lon": 80.259,
+      "location_precision": "approximate",
+      "road_km": 5.3,
+      "minutes_peak": 22,
+      "minutes_morning": 18,
+      "area_sqft": 858,
+      "furnishing": null,
+      "parking": "car",
+      "available_from": null,
+      "posted_on": "2026-11-30",
+      "posted_at": "2026-11-30T17:00+05:30",
+      "posted_by": "owner",
+      "floor": "4 of 4",
+      "bathrooms": 2,
+      "preferred_tenants": "family",
+      "notes": "1 car park · Move-in date not stated on OLX, ask the poster",
+      "photo": "https://apollo.olx.in/v1/files/b28eigkcudbg2-IN/image;s=480x360",
+      "photo_count": 5,
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1557,7 +1665,7 @@
       "furnishing": "fully-furnished",
       "parking": "car",
       "available_from": "immediate",
-      "posted_on": null,
+      "posted_on": "2026-11-29",
       "posted_at": "2026-11-29T05:15+05:30",
       "posted_by": "agent",
       "floor": "2 of 3",
@@ -1567,7 +1675,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1603,7 +1711,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9a984a1c8aaf101a1c9569ffa59ee/8aa9a984a1c8aaf101a1c9569ffa59ee_45859_enhance_medium.jpg",
       "photo_count": 2,
       "first_seen": "2026-11-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1639,44 +1747,8 @@
       "photo": "https://apollo.olx.in/v1/files/czht4ge5u3yf2-IN/image;s=480x360",
       "photo_count": 5,
       "first_seen": "2026-11-23",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
-    },
-    {
-      "id": "nobroker-714922af62",
-      "status": "active",
-      "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-21-shanthi-nagar-jamalia-nagar-jamalia-chennai-tamil-nadu-600012-india-chennai-for-rs-20000/ff808181576b697e01576b8d4b4208a3/detail",
-      "title": "2 BHK House for Rent  In 21, Shanthi Nagar, Jamalia Nagar, Jamalia, Chennai, Tamil Nadu 600012, India",
-      "type": "independent-house",
-      "bhk": 2,
-      "rent": 20000,
-      "maintenance": null,
-      "deposit": 200000,
-      "locality": "Jamalia",
-      "address": "Independent House, Opposite to Amromed, 21, Shanthi Nagar, Jamalia Nagar, Jamalia, Chennai, Tamil Nadu 600012, India, chennai",
-      "lat": 13.106228142788822,
-      "lon": 80.24732876569033,
-      "location_precision": "listing",
-      "road_km": 5.7,
-      "minutes_peak": 23,
-      "minutes_morning": 19,
-      "area_sqft": 1200,
-      "furnishing": "unfurnished",
-      "parking": "car",
-      "available_from": "2026-12-01",
-      "posted_on": "2026-11-23",
-      "posted_at": "2026-11-23T13:46+05:30",
-      "posted_by": "owner",
-      "floor": "Ground of 1",
-      "bathrooms": 2,
-      "preferred_tenants": "family",
-      "notes": "No lift · 0 yrs old · East facing",
-      "photo": "https://assets.nobroker.in/images/ff808181576b697e01576b8d4b4208a3/ff808181576b697e01576b8d4b4208a3_740328_50397_medium.jpg",
-      "photo_count": 5,
-      "first_seen": "2026-11-24",
-      "last_checked": "2026-11-29",
-      "missed_sweeps": 1
     },
     {
       "id": "nobroker-fdc357fde3",
@@ -1711,7 +1783,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1747,44 +1819,8 @@
       "photo": "https://assets.nobroker.in/images/8aa9bcfa9d61dd67019d6207a4d014cb/8aa9bcfa9d61dd67019d6207a4d014cb_37602_518976_medium.jpg",
       "photo_count": 5,
       "first_seen": "2026-10-28",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
-    },
-    {
-      "id": "nobroker-f9be172508",
-      "status": "active",
-      "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-perambur-chennai-for-rs-18000/8aa9a884a1a0584601a1a06c464e0c32/detail",
-      "title": "2 BHK Flat In Standalone Building  for Rent  In Perambur",
-      "type": "apartment",
-      "bhk": 2,
-      "rent": 18000,
-      "maintenance": 2000,
-      "deposit": 200000,
-      "locality": "Perambur",
-      "address": "Ramana Nagar,   near     Rajan Nursery And Primary School, Perambur, chennai",
-      "lat": 13.117361980582967,
-      "lon": 80.24523595346749,
-      "location_precision": "listing",
-      "road_km": 5.8,
-      "minutes_peak": 24,
-      "minutes_morning": 20,
-      "area_sqft": 860,
-      "furnishing": "semi-furnished",
-      "parking": "car+bike",
-      "available_from": "immediate",
-      "posted_on": "2026-11-03",
-      "posted_at": "2026-11-03T13:35+05:30",
-      "posted_by": "owner",
-      "floor": "3 of 3",
-      "bathrooms": 2,
-      "preferred_tenants": "family",
-      "notes": "Maintenance included · Lift · 1 yrs old",
-      "photo": null,
-      "photo_count": 0,
-      "first_seen": "2026-11-04",
-      "last_checked": "2026-11-29",
-      "missed_sweeps": 1
     },
     {
       "id": "nobroker-53753d7198",
@@ -1819,7 +1855,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f9303914b28ed01914b57e97f1573/8a9f9303914b28ed01914b57e97f1573_19618_693468_medium.jpg",
       "photo_count": 8,
       "first_seen": "2026-11-05",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1855,7 +1891,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f8c867c31081b017c3160b27e35f7/8a9f8c867c31081b017c3160b27e35f7_5994_134007_medium.jpg",
       "photo_count": 8,
       "first_seen": "2026-11-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1891,7 +1927,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9af84a1816dd201a1818892d410e9/8aa9af84a1816dd201a1818892d410e9_7148_923797_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-10-29",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1927,7 +1963,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-15",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -1964,7 +2000,7 @@
       "photo_count": 20,
       "first_seen": "2026-11-15",
       "last_checked": "2026-11-30",
-      "missed_sweeps": 0
+      "missed_sweeps": 1
     },
     {
       "id": "nobroker-ede1be710a",
@@ -1999,7 +2035,7 @@
       "photo": "https://assets.nobroker.in/images/ff80818163009e25016300c2335c0f34/ff80818163009e25016300c2335c0f34_55324_233383_medium.jpg",
       "photo_count": 3,
       "first_seen": "2026-11-24",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2035,7 +2071,7 @@
       "photo": "https://apollo.olx.in/v1/files/y9iiodspc8q42-IN/image;s=480x360",
       "photo_count": 9,
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2071,7 +2107,7 @@
       "photo": "https://apollo.olx.in/v1/files/kz7hp41eot4h1-IN/image;s=480x360",
       "photo_count": 2,
       "first_seen": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2097,8 +2133,8 @@
       "furnishing": "semi-furnished",
       "parking": "car",
       "available_from": "immediate",
-      "posted_on": "2026-11-28",
-      "posted_at": "2026-11-28T05:15+05:30",
+      "posted_on": null,
+      "posted_at": "2026-12-01T05:15+05:30",
       "posted_by": "agent",
       "floor": "12 of 14",
       "bathrooms": 3,
@@ -2107,7 +2143,7 @@
       "photo": "https://img.staticmb.com/mbimages/project/Photo_h470_w1080/Project-Photo-56-Prince-Courtyard-Chennai-5041069_480_1366_470_1080.jpg",
       "photo_count": 51,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2143,7 +2179,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVN99A9dsLNxyL5z9ge0f-XoUERg6rl/Photo_h470_w1080/27154193_9_all1_470_1080.jpg",
       "photo_count": 10,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2169,8 +2205,8 @@
       "furnishing": "fully-furnished",
       "parking": "car",
       "available_from": "immediate",
-      "posted_on": "2026-11-28",
-      "posted_at": "2026-11-28T05:15+05:30",
+      "posted_on": null,
+      "posted_at": "2026-12-01T05:15+05:30",
       "posted_by": "agent",
       "floor": "4 of 18",
       "bathrooms": 3,
@@ -2179,7 +2215,7 @@
       "photo": "https://img.staticmb.com/mbimages/project/Photo_h470_w1080/Project-Photo-34-DLF-Commanders-Court-Chennai-5030978_480_1366_470_1080.jpg",
       "photo_count": 41,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2215,7 +2251,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnjVE88E9dczLDypGdiol1hgGF7g5C9Q6/Photo_h470_w1080/82607489_7_1765904582276-592_470_1080.jpg",
       "photo_count": 15,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2241,8 +2277,8 @@
       "furnishing": "fully-furnished",
       "parking": "car",
       "available_from": "immediate",
-      "posted_on": "2026-11-28",
-      "posted_at": "2026-11-28T05:15+05:30",
+      "posted_on": null,
+      "posted_at": "2026-12-01T05:15+05:30",
       "posted_by": "agent",
       "floor": "2 of 17",
       "bathrooms": 3,
@@ -2251,7 +2287,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnjVB5tA9dcg2hCO6hlQN-VWPd3pdWE6v/Photo_h470_w1080/78889319_6_MG20250412WA0005_470_1080.jpg",
       "photo_count": 13,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2277,8 +2313,8 @@
       "furnishing": "fully-furnished",
       "parking": "car",
       "available_from": "immediate",
-      "posted_on": "2026-11-28",
-      "posted_at": "2026-11-28T05:15+05:30",
+      "posted_on": null,
+      "posted_at": "2026-12-01T05:15+05:30",
       "posted_by": "agent",
       "floor": "5 of 17",
       "bathrooms": 3,
@@ -2287,7 +2323,7 @@
       "photo": "https://img.staticmb.com/mbimages/project/Photo_h470_w1080/Project-Photo-34-DLF-Commanders-Court-Chennai-5030978_480_1366_470_1080.jpg",
       "photo_count": 41,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2313,8 +2349,8 @@
       "furnishing": "fully-furnished",
       "parking": "car",
       "available_from": "immediate",
-      "posted_on": "2026-11-28",
-      "posted_at": "2026-11-28T05:15+05:30",
+      "posted_on": null,
+      "posted_at": "2026-12-01T05:15+05:30",
       "posted_by": "agent",
       "floor": "4 of 17",
       "bathrooms": 3,
@@ -2323,7 +2359,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVN99s9dM16mZEnmQ142VHrrtnm2xgA/Photo_h470_w1080/84543313_3_MG20260507WA0001_470_1080.jpg",
       "photo_count": 7,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2359,7 +2395,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVK4849dcpiY2ROQC06Hz8KVsZn0VuR/Photo_h470_w1080/85487409_2_hatsAppImage20260703at4.53.45PM1_470_1080.jpeg",
       "photo_count": 5,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2395,7 +2431,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fc88281e3b4010181e3d917590c1e/8a9fc88281e3b4010181e3d917590c1e_2743_280539_medium.jpg",
       "photo_count": 10,
       "first_seen": "2026-10-21",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2431,8 +2467,8 @@
       "photo": "https://assets.nobroker.in/images/8a9f82c0708b0a920170910ce38f76e8/8a9f82c0708b0a920170910ce38f76e8_11391_39760_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-10-23",
-      "last_checked": "2026-11-29",
-      "missed_sweeps": 1
+      "last_checked": "2026-12-01",
+      "missed_sweeps": 0
     },
     {
       "id": "nobroker-c9acc22f65",
@@ -2467,7 +2503,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fa7849753813c019753e40fc629ef/8a9fa7849753813c019753e40fc629ef_96239_22318_medium.jpg",
       "photo_count": 9,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2503,7 +2539,7 @@
       "photo": "https://apollo.olx.in/v1/files/93xaeeqfso3y-IN/image;s=480x360",
       "photo_count": 7,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2539,7 +2575,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fa78499ce38530199cea55e4d21f6/8a9fa78499ce38530199cea55e4d21f6_59903_190040_medium.jpg",
       "photo_count": 50,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2565,8 +2601,8 @@
       "furnishing": "fully-furnished",
       "parking": "car",
       "available_from": "immediate",
-      "posted_on": "2026-11-28",
-      "posted_at": "2026-11-28T05:15+05:30",
+      "posted_on": null,
+      "posted_at": "2026-12-01T05:15+05:30",
       "posted_by": "agent",
       "floor": "4 of 17",
       "bathrooms": 2,
@@ -2575,7 +2611,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAmTVK98w9dc7Lg8AHJYaloepCKR_T0aRw/Photo_h470_w1080/58986191_3_PropertyImage363-6145437216497_470_1080.jpg",
       "photo_count": 9,
       "first_seen": "2026-11-05",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2611,7 +2647,7 @@
       "photo": "https://apollo.olx.in/v1/files/vsyk1htv5vjb3-IN/image;s=480x360",
       "photo_count": 6,
       "first_seen": "2026-11-06",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2647,7 +2683,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f97827e5d318b017e5daf060c3836/8a9f97827e5d318b017e5daf060c3836_26408_896437_medium.jpg",
       "photo_count": 9,
       "first_seen": "2026-11-11",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2672,7 +2708,7 @@
       "area_sqft": 700,
       "furnishing": "semi-furnished",
       "parking": "car",
-      "available_from": "2026-12-01",
+      "available_from": "immediate",
       "posted_on": "2026-11-12",
       "posted_at": "2026-11-12T14:25+05:30",
       "posted_by": "owner",
@@ -2683,7 +2719,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b89c9f17cd30019f1820f6db2b7f/8aa9b89c9f17cd30019f1820f6db2b7f_39602_464322_medium.jpg",
       "photo_count": 3,
       "first_seen": "2026-11-13",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2719,7 +2755,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-15",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2755,7 +2791,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-17",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2791,7 +2827,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-18",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2827,7 +2863,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f83c390fd44220190fd65f4d4117c/8a9f83c390fd44220190fd65f4d4117c_56506_975520_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-11-21",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2863,7 +2899,7 @@
       "photo": "https://apollo.olx.in/v1/files/ip7js3ghztw71-IN/image;s=480x360",
       "photo_count": 1,
       "first_seen": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2899,7 +2935,7 @@
       "photo": "https://apollo.olx.in/v1/files/tnc6fbk4o345-IN/image;s=480x360",
       "photo_count": 7,
       "first_seen": "2026-11-24",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2935,7 +2971,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVT89I9dshp2PsDOBOIFkfRzqK5LaU8/Photo_h470_w1080/86589305_3_hatsAppImage20260921at17.14.551_470_1080.jpeg",
       "photo_count": 11,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -2971,7 +3007,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVO-dQ9ds1meqNuWvd7i1cSBWsz9R2M/Photo_h470_w1080/87574841_4_MG20220926WA0012_470_1080.jpg",
       "photo_count": 6,
       "first_seen": "2026-11-27",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3007,7 +3043,7 @@
       "photo": "https://assets.nobroker.in/images/ff80818162f29f2a0162f3661b44586e/ff80818162f29f2a0162f3661b44586e_35122_306329_medium.jpg",
       "photo_count": 9,
       "first_seen": "2026-10-29",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3043,7 +3079,7 @@
       "photo": "https://apollo.olx.in/v1/files/5pfpxiw0zt711-IN/image;s=480x360",
       "photo_count": 19,
       "first_seen": "2026-10-29",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3079,7 +3115,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3115,7 +3151,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b2849ece7db2019ece98cfe606ad/8aa9b2849ece7db2019ece98cfe606ad_6717_571734_medium.jpg",
       "photo_count": 13,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3151,7 +3187,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b69ea1d4af3b01a1d4df3ef11cfe/8aa9b69ea1d4af3b01a1d4df3ef11cfe_64138_enhance_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-11-14",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3187,7 +3223,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9a184a1d4aeff01a1d4df51d21eaf/8aa9a184a1d4aeff01a1d4df51d21eaf_93938_enhance_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-11-14",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3223,7 +3259,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-29",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3248,7 +3284,7 @@
       "area_sqft": 1200,
       "furnishing": "semi-furnished",
       "parking": "car",
-      "available_from": "2026-12-01",
+      "available_from": "immediate",
       "posted_on": "2026-11-29",
       "posted_at": "2026-11-29T21:05+05:30",
       "posted_by": "owner",
@@ -3259,7 +3295,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9a6e1a227b95501a227e5defd1456/8aa9a6e1a227b95501a227e5defd1456_15806_171219_medium.jpg",
       "photo_count": 4,
       "first_seen": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3295,7 +3331,43 @@
       "photo": "https://assets.nobroker.in/images/8a9f168287e06d4f0187e0dc42cd452e/8a9f168287e06d4f0187e0dc42cd452e_47816_749505_medium.jpg",
       "photo_count": 9,
       "first_seen": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
+      "missed_sweeps": 0
+    },
+    {
+      "id": "nobroker-8f3aabddbb",
+      "status": "active",
+      "source": "nobroker",
+      "source_url": "https://www.nobroker.in/property/3-bhk-apartment-for-rent-in-dharmaprakash-kalyana-mandapam-chennai-for-rs-40000/8a9ff0828514989a018514b1aeca0eda/detail",
+      "title": "3 BHK Flat In Arihant Apartment, Purasawalkam  for Rent  In Dharmaprakash Kalyana Mandapam",
+      "type": "apartment",
+      "bhk": 3,
+      "rent": 40000,
+      "maintenance": 2500,
+      "deposit": 300000,
+      "locality": "Purasaiwakkam",
+      "address": "22, raja annamalai rd, opposit.dharma prakash kalyan madapam, , Dharmaprakash Kalyana Mandapam, chennai",
+      "lat": 13.0801173,
+      "lon": 80.25388439999999,
+      "location_precision": "listing",
+      "road_km": 6.4,
+      "minutes_peak": 26,
+      "minutes_morning": 22,
+      "area_sqft": 1350,
+      "furnishing": "fully-furnished",
+      "parking": "car+bike",
+      "available_from": "immediate",
+      "posted_on": "2026-11-30",
+      "posted_at": "2026-11-30T16:20+05:30",
+      "posted_by": "owner",
+      "floor": "3 of 3",
+      "bathrooms": 2,
+      "preferred_tenants": "family",
+      "notes": "Maintenance included · No lift · 10 yrs old",
+      "photo": "https://assets.nobroker.in/images/8a9ff0828514989a018514b1aeca0eda/8a9ff0828514989a018514b1aeca0eda_473547_382613_medium.jpg",
+      "photo_count": 10,
+      "first_seen": "2026-10-12",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3331,7 +3403,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fae83951402420195140907200149/8a9fae83951402420195140907200149_97548_437464_medium.jpg",
       "photo_count": 14,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3367,7 +3439,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b384a17b6b8401a17ba054731562/8aa9b384a17b6b8401a17ba054731562_15530_856139_medium.jpg",
       "photo_count": 7,
       "first_seen": "2026-10-28",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3403,7 +3475,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b44f9c5fae6c019c605a107f4dec/8aa9b44f9c5fae6c019c605a107f4dec_844721_935431_medium.jpg",
       "photo_count": 5,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3439,7 +3511,7 @@
       "photo": "https://apollo.olx.in/v1/files/pxtdsntvpiyu-IN/image;s=480x360",
       "photo_count": 8,
       "first_seen": "2026-11-21",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3475,7 +3547,7 @@
       "photo": "https://assets.nobroker.in/images/8aa99fb3a211a08301a212470d4e672c/8aa99fb3a211a08301a212470d4e672c_64640_422343_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-11-26",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3583,7 +3655,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3609,8 +3681,8 @@
       "furnishing": "fully-furnished",
       "parking": "car",
       "available_from": "immediate",
-      "posted_on": "2026-11-28",
-      "posted_at": "2026-11-28T05:15+05:30",
+      "posted_on": null,
+      "posted_at": "2026-12-01T05:15+05:30",
       "posted_by": "agent",
       "floor": "6 of 17",
       "bathrooms": 3,
@@ -3619,7 +3691,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAmDVO-dQ9dsx22eYPFmGWHAd0qotC3JM1/Photo_h470_w1080/70191041_4_MG20231126WA0031_470_1080.jpg",
       "photo_count": 16,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3655,7 +3727,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVP9dY9dssrEdf6U4v45g863Mm7X20g/Photo_h470_w1080/87016813_1_Living-area_470_1080.jpg",
       "photo_count": 2,
       "first_seen": "2026-10-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3691,7 +3763,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVP9dY9ds86eIL0_XBMSsTQXrDOCqKi/Photo_h470_w1080/87085485_1_8_470_1080.jpeg",
       "photo_count": 10,
       "first_seen": "2026-10-26",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3727,44 +3799,8 @@
       "photo": "https://assets.nobroker.in/images/8a9fb5827db99561017dbf11ff7c76ff/8a9fb5827db99561017dbf11ff7c76ff_25228_756063_medium.jpg",
       "photo_count": 7,
       "first_seen": "2026-10-28",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
-    },
-    {
-      "id": "olx-dd5182c8ff",
-      "status": "active",
-      "source": "olx",
-      "source_url": "https://www.olx.in/item/for-rent-houses-apartments-c1723-3-bhk-flats-apartments-1100-sq-ft-in-perambur-chennai-iid-1860336236",
-      "title": "Mpl real estate",
-      "type": "apartment",
-      "bhk": 3,
-      "rent": 35000,
-      "maintenance": 2500,
-      "deposit": null,
-      "locality": "Perambur",
-      "address": null,
-      "lat": 13.111,
-      "lon": 80.24,
-      "location_precision": "approximate",
-      "road_km": 7.0,
-      "minutes_peak": 29,
-      "minutes_morning": 24,
-      "area_sqft": 1100,
-      "furnishing": "semi-furnished",
-      "parking": "car",
-      "available_from": null,
-      "posted_on": "2026-11-21",
-      "posted_at": "2026-11-21T20:28+05:30",
-      "posted_by": "agent",
-      "floor": "3 of 3",
-      "bathrooms": 3,
-      "preferred_tenants": "family",
-      "notes": "1 car park · Move-in date not stated on OLX, ask the poster",
-      "photo": "https://apollo.olx.in/v1/files/ztfcxvvtnwdr1-IN/image;s=480x360",
-      "photo_count": 7,
-      "first_seen": "2026-10-31",
-      "last_checked": "2026-11-29",
-      "missed_sweeps": 1
     },
     {
       "id": "nobroker-5a150c9fca",
@@ -3799,7 +3835,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3835,7 +3871,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9a7ad9d66dc4f019d67a9a4206325/8aa9a7ad9d66dc4f019d67a9a4206325_72973_43949_medium.jpg",
       "photo_count": 5,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3871,7 +3907,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f8b4391d9e34c0191da18927a080b/8a9f8b4391d9e34c0191da18927a080b_103461_82280_medium.jpg",
       "photo_count": 8,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3907,7 +3943,7 @@
       "photo": "https://apollo.olx.in/v1/files/gd9pm6zsxahq2-IN/image;s=480x360",
       "photo_count": 9,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3943,7 +3979,7 @@
       "photo": "https://apollo.olx.in/v1/files/1q815y2oon0q2-IN/image;s=480x360",
       "photo_count": 4,
       "first_seen": "2026-11-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -3979,7 +4015,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b9849fabef1c019fac3fc34b26c9/8aa9b9849fabef1c019fac3fc34b26c9_70020_953743_medium.jpg",
       "photo_count": 9,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4015,7 +4051,7 @@
       "photo": "https://apollo.olx.in/v1/files/t3twre3p8ehh3-IN/image;s=480x360",
       "photo_count": 1,
       "first_seen": "2026-11-15",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4051,7 +4087,7 @@
       "photo": "https://assets.nobroker.in/images/8a02ec466f046049016f08415d1b438c/8a02ec466f046049016f08415d1b438c_92777_176109_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-11-20",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4087,7 +4123,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9a30ea21bf26d01a21c2964b122d7/8aa9a30ea21bf26d01a21c2964b122d7_35889_28560_medium.jpg",
       "photo_count": 4,
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4123,7 +4159,7 @@
       "photo": "https://apollo.olx.in/v1/files/trhllgs8keyy-IN/image;s=480x360",
       "photo_count": 20,
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4159,7 +4195,43 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
+      "missed_sweeps": 0
+    },
+    {
+      "id": "nobroker-0701835505",
+      "status": "active",
+      "source": "nobroker",
+      "source_url": "https://www.nobroker.in/property/3-bhk-apartment-for-rent-in-egmore-chennai-for-rs-50000/8aa9a776a22cdfc701a22d7b9d224290/detail",
+      "title": "3 BHK Flat In Parsn Towers, Egmore for Rent  In Egmore",
+      "type": "apartment",
+      "bhk": 3,
+      "rent": 50000,
+      "maintenance": 2700,
+      "deposit": 500000,
+      "locality": "Egmore",
+      "address": "Egmore, Chennai, Tamil Nadu 600008, Egmore, chennai",
+      "lat": 13.0698741,
+      "lon": 80.2537537,
+      "location_precision": "listing",
+      "road_km": 7.0,
+      "minutes_peak": 29,
+      "minutes_morning": 24,
+      "area_sqft": 1600,
+      "furnishing": "semi-furnished",
+      "parking": "car+bike",
+      "available_from": "2027-01-09",
+      "posted_on": "2026-11-30",
+      "posted_at": "2026-11-30T23:15+05:30",
+      "posted_by": "owner",
+      "floor": "1 of 8",
+      "bathrooms": 3,
+      "preferred_tenants": "any",
+      "notes": "Maintenance included · Lift · 10 yrs old · East facing",
+      "photo": "https://assets.nobroker.in/images/8aa9a776a22cdfc701a22d7b9d224290/8aa9a776a22cdfc701a22d7b9d224290_7073_995146_medium.jpg",
+      "photo_count": 12,
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4195,7 +4267,7 @@
       "photo": "https://assets.nobroker.in/images/8aa996e19f01fd5b019f021c382c07a0/8aa996e19f01fd5b019f021c382c07a0_39585_239898_medium.jpg",
       "photo_count": 13,
       "first_seen": "2026-10-17",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4231,7 +4303,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f9d827b24af3c017b25297b9b4302/8a9f9d827b24af3c017b25297b9b4302_98212_841277_medium.jpg",
       "photo_count": 2,
       "first_seen": "2026-10-31",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4267,7 +4339,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fac84943ae20101943b15904914bd/8a9fac84943ae20101943b15904914bd_66806_950637_medium.jpg",
       "photo_count": 29,
       "first_seen": "2026-11-08",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4303,7 +4375,7 @@
       "photo": "https://assets.nobroker.in/images/8aa994429f305637019f306bd8a906a8/8aa994429f305637019f306bd8a906a8_60065_20736_medium.jpg",
       "photo_count": 14,
       "first_seen": "2026-11-15",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4339,7 +4411,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4375,7 +4447,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f878b6fb4a4b8016fb73eed7820e7/8a9f878b6fb4a4b8016fb73eed7820e7_14760_225632_medium.jpg",
       "photo_count": 2,
       "first_seen": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4411,7 +4483,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9ab20a1dd443801a1dd96eacd27f3/8aa9ab20a1dd443801a1dd96eacd27f3_95625_951403_medium.jpg",
       "photo_count": 6,
       "first_seen": "2026-11-25",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4447,7 +4519,79 @@
       "photo": "https://assets.nobroker.in/images/ff808181647d74e801647e5347471410/ff808181647d74e801647e5347471410_59879_441712_medium.jpg",
       "photo_count": 38,
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
+      "missed_sweeps": 0
+    },
+    {
+      "id": "nobroker-0d2994c9dc",
+      "status": "active",
+      "source": "nobroker",
+      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-ayanavaram-chennai-for-rs-23000/ff8081816976940e016976bf0ef90bd4/detail",
+      "title": "2 BHK Flat In Sayani Complex for Rent  In Ayanavaram",
+      "type": "apartment",
+      "bhk": 2,
+      "rent": 23000,
+      "maintenance": 3000,
+      "deposit": 150000,
+      "locality": "Ayanavaram",
+      "address": "Old No. 354, 96, Konnur High Rd, ICF South Colony, V.P.Colony, Ayanavaram, Chennai, Tamil Nadu 600023, India, Ayanavaram, chennai",
+      "lat": 13.0980461,
+      "lon": 80.2388117,
+      "location_precision": "listing",
+      "road_km": 7.3,
+      "minutes_peak": 30,
+      "minutes_morning": 25,
+      "area_sqft": 1000,
+      "furnishing": "fully-furnished",
+      "parking": "car",
+      "available_from": "immediate",
+      "posted_on": "2026-11-30",
+      "posted_at": "2026-11-30T18:05+05:30",
+      "posted_by": "owner",
+      "floor": "Ground of 3",
+      "bathrooms": 2,
+      "preferred_tenants": "family",
+      "notes": "Rent negotiable · Maintenance included · Lift · 5 yrs old · East facing",
+      "photo": "https://assets.nobroker.in/images/ff8081816976940e016976bf0ef90bd4/ff8081816976940e016976bf0ef90bd4_87060_441177_medium.jpg",
+      "photo_count": 14,
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "missed_sweeps": 0
+    },
+    {
+      "id": "nobroker-1c893f62f2",
+      "status": "active",
+      "source": "nobroker",
+      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-ayanavaram-chennai-for-rs-45000/8aa9bef7a22c409b01a22c4da632064f/detail",
+      "title": "2 BHK Flat In Doshi Sri Mahalakshmi Utsav for Rent  In Ayanavaram",
+      "type": "apartment",
+      "bhk": 2,
+      "rent": 45000,
+      "maintenance": null,
+      "deposit": 450000,
+      "locality": "Ayanavaram",
+      "address": "Doshi Sri Mahalakshmi Utsav, Ayanavaram, chennai",
+      "lat": 13.0986646,
+      "lon": 80.2369952,
+      "location_precision": "listing",
+      "road_km": 7.3,
+      "minutes_peak": 30,
+      "minutes_morning": 25,
+      "area_sqft": 970,
+      "furnishing": "fully-furnished",
+      "parking": "car+bike",
+      "available_from": "immediate",
+      "posted_on": "2026-11-30",
+      "posted_at": "2026-11-30T17:30+05:30",
+      "posted_by": "owner",
+      "floor": "2 of 11",
+      "bathrooms": 2,
+      "preferred_tenants": "family",
+      "notes": "Lift · 10 yrs old · South facing",
+      "photo": "https://assets.nobroker.in/images/8aa9bef7a22c409b01a22c4da632064f/8aa9bef7a22c409b01a22c4da632064f_16540_491273_medium.jpg",
+      "photo_count": 17,
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4483,7 +4627,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fae8278494fd20178495c84ee04b7/8a9fae8278494fd20178495c84ee04b7_2951_890457_medium.jpg",
       "photo_count": 41,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4519,7 +4663,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9a52f9f02e636019f03008cea0aea/8aa9a52f9f02e636019f03008cea0aea_42828_398471_medium.jpg",
       "photo_count": 13,
       "first_seen": "2026-10-23",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4555,7 +4699,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-06",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4591,7 +4735,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f915d750cdded017510a43f285954/8a9f915d750cdded017510a43f285954_89984_724276_medium.jpg",
       "photo_count": 23,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4627,7 +4771,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b9849a76723f019a76d7b0cb2a37/8aa9b9849a76723f019a76d7b0cb2a37_210011_172632_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-11-25",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4663,7 +4807,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9a984a22112ba01a2211c0965055d/8aa9a984a22112ba01a2211c0965055d_94160_141830_medium.jpg",
       "photo_count": 9,
       "first_seen": "2026-11-29",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4699,7 +4843,79 @@
       "photo": "https://apollo.olx.in/v1/files/94oq7l08qu6u-IN/image;s=480x360",
       "photo_count": 5,
       "first_seen": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
+      "missed_sweeps": 0
+    },
+    {
+      "id": "nobroker-e14b676c1b",
+      "status": "active",
+      "source": "nobroker",
+      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in--kodungaiyur-chennai-for-rs-15000/8a9f8c839212f71101921328647512e8/detail",
+      "title": "2 BHK House for Rent  In  Kodungaiyur",
+      "type": "independent-house",
+      "bhk": 2,
+      "rent": 15000,
+      "maintenance": null,
+      "deposit": 100000,
+      "locality": "Kodungaiyur",
+      "address": "Independent House, Muthamizh Nagar, Near F.E.S. Matriculation Higher Secondary School,  Kodungaiyur, chennai",
+      "lat": 13.13559014153966,
+      "lon": 80.25138252702284,
+      "location_precision": "listing",
+      "road_km": 7.6,
+      "minutes_peak": 31,
+      "minutes_morning": 26,
+      "area_sqft": 800,
+      "furnishing": "unfurnished",
+      "parking": "car+bike",
+      "available_from": "immediate",
+      "posted_on": "2026-11-30",
+      "posted_at": "2026-11-30T11:40+05:30",
+      "posted_by": "owner",
+      "floor": "Ground of 1",
+      "bathrooms": 2,
+      "preferred_tenants": "family",
+      "notes": "No lift · 5 yrs old",
+      "photo": null,
+      "photo_count": 0,
+      "first_seen": "2026-10-22",
+      "last_checked": "2026-12-01",
+      "missed_sweeps": 0
+    },
+    {
+      "id": "nobroker-cb9a93e532",
+      "status": "active",
+      "source": "nobroker",
+      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-balaji-nagar-chennai-for-rs-48000/8a9fd882865864c201865896eef91806/detail",
+      "title": "2 BHK Flat In  Vijaya, Chennai for Rent  In Balaji Nagar",
+      "type": "apartment",
+      "bhk": 2,
+      "rent": 48000,
+      "maintenance": null,
+      "deposit": 400000,
+      "locality": "Royapettah",
+      "address": "Balaji nagar 1st street, Balaji Nagar, chennai",
+      "lat": 13.0506222,
+      "lon": 80.26795159999999,
+      "location_precision": "listing",
+      "road_km": 7.7,
+      "minutes_peak": 31,
+      "minutes_morning": 26,
+      "area_sqft": 1080,
+      "furnishing": "semi-furnished",
+      "parking": "car",
+      "available_from": "immediate",
+      "posted_on": "2026-11-30",
+      "posted_at": "2026-11-30T18:27+05:30",
+      "posted_by": "owner",
+      "floor": "4 of 4",
+      "bathrooms": 2,
+      "preferred_tenants": "family",
+      "notes": "Rent negotiable · Lift · 10 yrs old · South facing",
+      "photo": "https://assets.nobroker.in/images/8a9fd882865864c201865896eef91806/8a9fd882865864c201865896eef91806_48848_383638_medium.jpg",
+      "photo_count": 11,
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4735,7 +4951,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4771,7 +4987,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mDkjVP9dY9dsil-_n7Yc9afnRr-Q0Djsmf/Photo_h470_w1080/45587229_5_Hall_470_1080.jpeg",
       "photo_count": 5,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4807,7 +5023,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9af209cd652a9019cd6e5380a4a00/8aa9af209cd652a9019cd6e5380a4a00_74215_213638_medium.jpg",
       "photo_count": 6,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4843,7 +5059,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f9b8498bb8fed0198bb966c02014f/8a9f9b8498bb8fed0198bb966c02014f_33794_542400_medium.jpg",
       "photo_count": 5,
       "first_seen": "2026-10-20",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4879,7 +5095,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f80ee7033520d017033c45cac338c/8a9f80ee7033520d017033c45cac338c_51693_526820_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4915,7 +5131,7 @@
       "photo": "https://assets.nobroker.in/images/8aa991b09dd31b6d019dd4105e9277ec/8aa991b09dd31b6d019dd4105e9277ec_99262_271360_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4951,7 +5167,7 @@
       "photo": "https://assets.nobroker.in/images/8aa99c60a1447d0101a144c67f392d36/8aa99c60a1447d0101a144c67f392d36_89301_389072_medium.jpg",
       "photo_count": 17,
       "first_seen": "2026-11-04",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -4987,7 +5203,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b8899d3f2994019d3ffdf8a841a9/8aa9b8899d3f2994019d3ffdf8a841a9_58376_883457_medium.jpg",
       "photo_count": 15,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5023,7 +5239,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fad84971a6cff01971a8fe4890cc8/8a9fad84971a6cff01971a8fe4890cc8_67672_465150_medium.jpg",
       "photo_count": 4,
       "first_seen": "2026-11-09",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5059,7 +5275,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9ac84a1bfb1c201a1c010790632e6/8aa9ac84a1bfb1c201a1c010790632e6_89283_442752_medium.jpg",
       "photo_count": 4,
       "first_seen": "2026-11-10",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5095,7 +5311,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b22c9f5be5da019f5c4df8dd2b6a/8aa9b22c9f5be5da019f5c4df8dd2b6a_49029_463210_medium.jpg",
       "photo_count": 7,
       "first_seen": "2026-11-10",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5131,7 +5347,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9ac84a12abce501a12b3abb48570f/8aa9ac84a12abce501a12b3abb48570f_13337_990738_medium.jpg",
       "photo_count": 35,
       "first_seen": "2026-11-14",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5167,7 +5383,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b3e9a1e7917601a1e83dd1fc5fcd/8aa9b3e9a1e7917601a1e83dd1fc5fcd_89116_enhance_medium.jpg",
       "photo_count": 7,
       "first_seen": "2026-11-18",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5203,7 +5419,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f85438e22abc2018e22d51b621e0b/8a9f85438e22abc2018e22d51b621e0b_76679_105348_medium.jpg",
       "photo_count": 16,
       "first_seen": "2026-11-18",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5239,7 +5455,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-21",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5275,7 +5491,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9adbfa1f95ffb01a1f9c72eec2669/8aa9adbfa1f95ffb01a1f9c72eec2669_11401_455288_medium.jpg",
       "photo_count": 14,
       "first_seen": "2026-11-21",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5311,7 +5527,7 @@
       "photo": "https://apollo.olx.in/v1/files/vadz715ysbde-IN/image;s=480x360",
       "photo_count": 1,
       "first_seen": "2026-11-21",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5347,7 +5563,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b84b9b07800d019b07cc09281d7f/8aa9b84b9b07800d019b07cc09281d7f_33991_832966_medium.jpg",
       "photo_count": 20,
       "first_seen": "2026-11-23",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5383,7 +5599,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-25",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5410,7 +5626,7 @@
       "parking": "car",
       "available_from": "immediate",
       "posted_on": null,
-      "posted_at": "2026-11-30T05:07+05:30",
+      "posted_at": "2026-12-01T05:08+05:30",
       "posted_by": "owner",
       "floor": "2 of 2",
       "bathrooms": 2,
@@ -5419,7 +5635,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVO-dQ9ds9uzgnpDYqh3TLnRFeJX_pN/Photo_h470_w1080/87487395_3_PropertyImage1795626224478_470_1080.jpg",
       "photo_count": 19,
       "first_seen": "2026-11-26",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5455,7 +5671,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fd88386c677820186c691a4c90ec1/8a9fd88386c677820186c691a4c90ec1_44885_429314_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-11-26",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5480,7 +5696,7 @@
       "area_sqft": 1200,
       "furnishing": "unfurnished",
       "parking": "car",
-      "available_from": "immediate",
+      "available_from": "2026-12-04",
       "posted_on": "2026-11-25",
       "posted_at": "2026-11-25T15:56+05:30",
       "posted_by": "owner",
@@ -5491,7 +5707,7 @@
       "photo": "https://assets.nobroker.in/images/ff80818166709ee401667605157c10dd/ff80818166709ee401667605157c10dd_38405_619656_medium.jpg",
       "photo_count": 27,
       "first_seen": "2026-11-26",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5527,7 +5743,7 @@
       "photo": "https://apollo.olx.in/v1/files/csy0poevmriz2-IN/image;s=480x360",
       "photo_count": 3,
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5563,7 +5779,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b8d19aaba9a2019aabc4debf0947/8aa9b8d19aaba9a2019aabc4debf0947_50132_648706_medium.jpg",
       "photo_count": 7,
       "first_seen": "2026-11-29",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5599,7 +5815,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9ba0d9ef7b08b019ef7efb6c9122d/8aa9ba0d9ef7b08b019ef7efb6c9122d_94226_549063_medium.jpg",
       "photo_count": 9,
       "first_seen": "2026-11-29",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5635,7 +5851,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fad2580263d2d018026d76d975ba8/8a9fad2580263d2d018026d76d975ba8_97628_501178_medium.jpg",
       "photo_count": 10,
       "first_seen": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5671,7 +5887,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAmDVO-dQ9dMgJGjRWxUB01TnfFEidbp26/Photo_h470_w1080/69860249_3_PXL20231028094928713_470_1080.jpg",
       "photo_count": 9,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5707,7 +5923,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fb088962dfccd01962e621b66308e/8a9fb088962dfccd01962e621b66308e_54060_610631_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-10-28",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5743,7 +5959,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-10-28",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5779,7 +5995,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f9156750860a10175090f6c594509/8a9f9156750860a10175090f6c594509_85110_210487_medium.jpg",
       "photo_count": 5,
       "first_seen": "2026-10-28",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5815,7 +6031,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fa082825cb92e01825d26caee47fe/8a9fa082825cb92e01825d26caee47fe_52797_939823_medium.jpg",
       "photo_count": 15,
       "first_seen": "2026-11-04",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5851,7 +6067,7 @@
       "photo": "https://apollo.olx.in/v1/files/w6g0sg90vtyo3-IN/image;s=480x360",
       "photo_count": 13,
       "first_seen": "2026-11-05",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5876,7 +6092,7 @@
       "area_sqft": 1684,
       "furnishing": "semi-furnished",
       "parking": "car",
-      "available_from": "2026-12-01",
+      "available_from": "immediate",
       "posted_on": "2026-11-07",
       "posted_at": "2026-11-07T11:30+05:30",
       "posted_by": "owner",
@@ -5887,7 +6103,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f87158e50c2f7018e511d3c8a3572/8a9f87158e50c2f7018e511d3c8a3572_38955_701380_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-11-08",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5912,7 +6128,7 @@
       "area_sqft": 1550,
       "furnishing": "semi-furnished",
       "parking": "car+bike",
-      "available_from": "2026-12-01",
+      "available_from": "immediate",
       "posted_on": "2026-11-09",
       "posted_at": "2026-11-09T11:46+05:30",
       "posted_by": "owner",
@@ -5923,7 +6139,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fcc8283176805018317a8a5442b63/8a9fcc8283176805018317a8a5442b63_91253_492137_medium.jpg",
       "photo_count": 11,
       "first_seen": "2026-11-10",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5959,7 +6175,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-10",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -5995,7 +6211,7 @@
       "photo": "https://assets.nobroker.in/images/8a9ff082860870d601860883182705ec/8a9ff082860870d601860883182705ec_39269_805355_medium.jpg",
       "photo_count": 5,
       "first_seen": "2026-11-19",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6031,7 +6247,7 @@
       "photo": "https://assets.nobroker.in/images/ff8081815941163a015943d1de380fe8/ff8081815941163a015943d1de380fe8_44688_316287_medium.jpg",
       "photo_count": 16,
       "first_seen": "2026-11-19",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6067,7 +6283,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-20",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6103,7 +6319,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-21",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6139,7 +6355,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f91a2a19004e801a190d26e7d2e8b/8a9f91a2a19004e801a190d26e7d2e8b_56797_787406_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6175,7 +6391,43 @@
       "photo": "https://assets.nobroker.in/images/8a9fbd8286307b400186309a15b211d1/8a9fbd8286307b400186309a15b211d1_22342_858357_medium.jpg",
       "photo_count": 3,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
+      "missed_sweeps": 0
+    },
+    {
+      "id": "nobroker-54471a333a",
+      "status": "active",
+      "source": "nobroker",
+      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-ponniammanmedu-chennai-for-rs-12000/8a9fd88286ca55850186cac0345d4a4d/detail",
+      "title": "2 BHK House for Rent  In Ponniammanmedu",
+      "type": "independent-house",
+      "bhk": 2,
+      "rent": 12000,
+      "maintenance": null,
+      "deposit": 100000,
+      "locality": "Perambur",
+      "address": "Independent House, 80 Feet Rd  near nayara petrol bunk, Ponniammanmedu, chennai",
+      "lat": 13.127962218324106,
+      "lon": 80.23069203515786,
+      "location_precision": "listing",
+      "road_km": 8.1,
+      "minutes_peak": 33,
+      "minutes_morning": 27,
+      "area_sqft": 700,
+      "furnishing": "unfurnished",
+      "parking": "car+bike",
+      "available_from": "immediate",
+      "posted_on": "2026-11-30",
+      "posted_at": "2026-11-30T19:20+05:30",
+      "posted_by": "owner",
+      "floor": "2 of 2",
+      "bathrooms": 2,
+      "preferred_tenants": "family",
+      "notes": "Rent negotiable · No lift · 5 yrs old",
+      "photo": null,
+      "photo_count": 0,
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6211,7 +6463,7 @@
       "photo": "https://apollo.olx.in/v1/files/ejek6o8tz2w1-IN/image;s=480x360",
       "photo_count": 5,
       "first_seen": "2026-11-23",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6247,7 +6499,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVK98w9dslLMESzzfwO6PtcTu7OikXs/Photo_h470_w1080/83098331_6_hatsAppImage20260123at13.35.02_470_1080.jpeg",
       "photo_count": 16,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6283,7 +6535,7 @@
       "photo": "https://assets.nobroker.in/images/ff8081816df1eca6016df20529eb0e10/ff8081816df1eca6016df20529eb0e10_4195_530983_medium.jpg",
       "photo_count": 12,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6319,7 +6571,7 @@
       "photo": "https://assets.nobroker.in/images/ff8081816a151c04016a15f934174109/ff8081816a151c04016a15f934174109_748361_438152_medium.jpg",
       "photo_count": 48,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6355,7 +6607,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b3119fb115a9019fb14967891568/8aa9b3119fb115a9019fb14967891568_44584_477207_medium.jpg",
       "photo_count": 10,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6391,7 +6643,7 @@
       "photo": "https://assets.nobroker.in/images/8aa99ecaa107556801a107d2b90238e7/8aa99ecaa107556801a107d2b90238e7_852665_371272_medium.jpg",
       "photo_count": 11,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6427,7 +6679,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f088288cc3ed50188cc82667f0e25/8a9f088288cc3ed50188cc82667f0e25_87131_273210_medium.jpg",
       "photo_count": 9,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6463,7 +6715,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVP9dY9dc5n3RNLlfncNvnLXMlsy_DJ/Photo_h470_w1080/86929143_2_hatsAppImage20261014at4.57.38PM1_470_1080.jpeg",
       "photo_count": 17,
       "first_seen": "2026-10-15",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6489,8 +6741,8 @@
       "furnishing": "fully-furnished",
       "parking": "car",
       "available_from": "immediate",
-      "posted_on": "2026-11-28",
-      "posted_at": "2026-11-28T05:15+05:30",
+      "posted_on": null,
+      "posted_at": "2026-12-01T05:15+05:30",
       "posted_by": "agent",
       "floor": "2 of 4",
       "bathrooms": 3,
@@ -6499,7 +6751,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-10-16",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6535,7 +6787,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVP9dY9dc2KM-yPaTrrS67EvWuLNGTo/Photo_h470_w1080/86975323_5_000398447_470_1080.jpg",
       "photo_count": 8,
       "first_seen": "2026-10-18",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6571,7 +6823,7 @@
       "photo": "https://assets.nobroker.in/images/8aa99e74a129e1b901a12a7345d27119/8aa99e74a129e1b901a12a7345d27119_71903_429673_medium.jpg",
       "photo_count": 35,
       "first_seen": "2026-10-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6607,7 +6859,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9ca0f9daf0688019daf54babc205d/8aa9ca0f9daf0688019daf54babc205d_25581_125374_medium.jpg",
       "photo_count": 2,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6643,7 +6895,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-10-28",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6668,7 +6920,7 @@
       "area_sqft": 1500,
       "furnishing": "semi-furnished",
       "parking": "car+bike",
-      "available_from": "2026-12-01",
+      "available_from": "immediate",
       "posted_on": "2026-10-24",
       "posted_at": "2026-10-24T16:40+05:30",
       "posted_by": "owner",
@@ -6679,7 +6931,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fab8278d457e80178d4f8b1aa5383/8a9fab8278d457e80178d4f8b1aa5383_43864_873457_medium.jpg",
       "photo_count": 16,
       "first_seen": "2026-10-25",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6715,7 +6967,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b484a1876f7601a187859f050d0d/8aa9b484a1876f7601a187859f050d0d_33836_356116_medium.jpg",
       "photo_count": 5,
       "first_seen": "2026-10-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6741,8 +6993,8 @@
       "furnishing": "semi-furnished",
       "parking": "car",
       "available_from": "immediate",
-      "posted_on": "2026-11-28",
-      "posted_at": "2026-11-28T05:15+05:30",
+      "posted_on": null,
+      "posted_at": "2026-12-01T05:15+05:30",
       "posted_by": "agent",
       "floor": "2 of 5",
       "bathrooms": 4,
@@ -6751,7 +7003,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAmDVG88A9dcqIDSKEFBByHsG0tSiNQ7uW/Photo_h470_w1080/65560527_9_PropertyImage678-1706552367023_470_1080.jpg",
       "photo_count": 11,
       "first_seen": "2026-11-05",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6787,7 +7039,7 @@
       "photo": "https://apollo.olx.in/v1/files/yzovk9l6uczc2-IN/image;s=480x360",
       "photo_count": 6,
       "first_seen": "2026-11-05",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6823,7 +7075,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f92438fdc7c2c018fdc8c9d410440/8a9f92438fdc7c2c018fdc8c9d410440_39488_716713_medium.jpg",
       "photo_count": 7,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6859,7 +7111,7 @@
       "photo": "https://apollo.olx.in/v1/files/kqyertv7wf19-IN/image;s=480x360",
       "photo_count": 5,
       "first_seen": "2026-11-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6895,7 +7147,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f88438d9c620c018d9cc487e24e90/8a9f88438d9c620c018d9cc487e24e90_28014_219527_medium.jpg",
       "photo_count": 2,
       "first_seen": "2026-11-16",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -6932,7 +7184,7 @@
       "photo_count": 1,
       "first_seen": "2026-11-16",
       "last_checked": "2026-11-30",
-      "missed_sweeps": 0
+      "missed_sweeps": 1
     },
     {
       "id": "magicbricks-59a6012491",
@@ -6967,7 +7219,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVO-dQ9dc3ehWeSmcAG3Fjzp4zMYTwH/Photo_h470_w1080/87410911_3_hatsAppImage20261117at11.20.56AM_470_1080.jpeg",
       "photo_count": 3,
       "first_seen": "2026-11-18",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7003,7 +7255,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnzVP9dY9dMLgVlqy5KKAFp5ZF3kedI0T/Photo_h470_w1080/75342807_1_hatsAppImage20241007at4.40.31PM1_470_1080.jpeg",
       "photo_count": 5,
       "first_seen": "2026-11-18",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7039,7 +7291,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVO-dQ9dsqa_QmkCM_4Wsv3ZrChX0Yv/Photo_h470_w1080/87467173_5_hatsAppImage20261120at12.20.35PM_470_1080.jpeg",
       "photo_count": 10,
       "first_seen": "2026-11-21",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7064,7 +7316,7 @@
       "area_sqft": 1200,
       "furnishing": "unfurnished",
       "parking": "car+bike",
-      "available_from": "2026-12-01",
+      "available_from": "immediate",
       "posted_on": "2026-11-20",
       "posted_at": "2026-11-20T11:46+05:30",
       "posted_by": "owner",
@@ -7075,7 +7327,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f9603906f414a01906fa866680f85/8a9f9603906f414a01906fa866680f85_50073_573573_medium.jpg",
       "photo_count": 10,
       "first_seen": "2026-11-21",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7111,7 +7363,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7147,7 +7399,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9a9caa147ebbd01a148ad2b4c7424/8aa9a9caa147ebbd01a148ad2b4c7424_127584_388742_medium.jpg",
       "photo_count": 27,
       "first_seen": "2026-11-23",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7172,7 +7424,7 @@
       "area_sqft": 1200,
       "furnishing": "unfurnished",
       "parking": "car",
-      "available_from": "2026-12-01",
+      "available_from": "immediate",
       "posted_on": "2026-11-23",
       "posted_at": "2026-11-23T19:40+05:30",
       "posted_by": "owner",
@@ -7183,7 +7435,7 @@
       "photo": "https://assets.nobroker.in/images/8a9faf8a98602d660198605d9f661285/8a9faf8a98602d660198605d9f661285_77069_39830_medium.jpg",
       "photo_count": 5,
       "first_seen": "2026-11-24",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7219,7 +7471,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f898395086c3001950882782a0917/8a9f898395086c3001950882782a0917_75592_623502_medium.jpg",
       "photo_count": 33,
       "first_seen": "2026-11-13",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7256,7 +7508,7 @@
       "photo_count": 0,
       "first_seen": "2026-11-26",
       "last_checked": "2026-11-30",
-      "missed_sweeps": 0
+      "missed_sweeps": 1
     },
     {
       "id": "olx-f53b73cb03",
@@ -7291,7 +7543,7 @@
       "photo": "https://apollo.olx.in/v1/files/okd26rasvhq03-IN/image;s=480x360",
       "photo_count": 1,
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7306,7 +7558,7 @@
       "maintenance": 2500,
       "deposit": 200000,
       "locality": "Purasaiwakkam",
-      "address": "Kellys, Near  Hindustan Bible Institute, Kilpauk, chennai",
+      "address": "Kellys, Near Hindustan Bible Institute, Kilpauk, chennai",
       "lat": 13.088644825500394,
       "lon": 80.2450687879051,
       "location_precision": "listing",
@@ -7322,12 +7574,12 @@
       "posted_by": "owner",
       "floor": "2 of 3",
       "bathrooms": 2,
-      "preferred_tenants": null,
+      "preferred_tenants": "family",
       "notes": "Maintenance included · Lift · 5 yrs old · South facing",
       "photo": "https://assets.nobroker.in/images/ff8081816507f4cf01650db6bf121e8b/ff8081816507f4cf01650db6bf121e8b_82845_237064_medium.jpg",
       "photo_count": 5,
       "first_seen": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7363,7 +7615,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fb182796ed65201796f28773124a7/8a9fb182796ed65201796f28773124a7_47653_881538_medium.jpg",
       "photo_count": 7,
       "first_seen": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7399,7 +7651,43 @@
       "photo": "https://apollo.olx.in/v1/files/4bqnxdfgnkog1-IN/image;s=480x360",
       "photo_count": 2,
       "first_seen": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
+      "missed_sweeps": 0
+    },
+    {
+      "id": "nobroker-d42803d252",
+      "status": "active",
+      "source": "nobroker",
+      "source_url": "https://www.nobroker.in/property/3-bhk-apartment-for-rent-in-chetpet-chennai-for-rs-35000/8a9fab827df4e8d3017df58732065695/detail",
+      "title": "3 BHK Flat In Alacrity Kenwith Garden for Rent  In Chetpet",
+      "type": "apartment",
+      "bhk": 3,
+      "rent": 35000,
+      "maintenance": 2500,
+      "deposit": 350000,
+      "locality": "Chetpet",
+      "address": "Near ST COURIER, Chetpet, chennai",
+      "lat": 13.073468,
+      "lon": 80.242145,
+      "location_precision": "listing",
+      "road_km": 8.3,
+      "minutes_peak": 34,
+      "minutes_morning": 28,
+      "area_sqft": 1320,
+      "furnishing": "unfurnished",
+      "parking": "car+bike",
+      "available_from": "immediate",
+      "posted_on": "2026-11-30",
+      "posted_at": "2026-11-30T10:45+05:30",
+      "posted_by": "owner",
+      "floor": "2 of 3",
+      "bathrooms": 2,
+      "preferred_tenants": "family",
+      "notes": "Maintenance included · No lift · 10 yrs old",
+      "photo": "https://assets.nobroker.in/images/8a9fab827df4e8d3017df58732065695/8a9fab827df4e8d3017df58732065695_83482_228224_medium.jpg",
+      "photo_count": 1,
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7435,7 +7723,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f86bd714238d50171492d055078b0/8a9f86bd714238d50171492d055078b0_7038_748942_medium.jpg",
       "photo_count": 18,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7461,8 +7749,8 @@
       "furnishing": "semi-furnished",
       "parking": "car",
       "available_from": "immediate",
-      "posted_on": "2026-11-28",
-      "posted_at": "2026-11-28T05:15+05:30",
+      "posted_on": null,
+      "posted_at": "2026-12-01T05:15+05:30",
       "posted_by": "agent",
       "floor": "3 of 3",
       "bathrooms": 3,
@@ -7471,7 +7759,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVP9dY9dMioVa9p0pKZ_q10AdH2RzgM/Photo_h470_w1080/86739283_1_PropertyImage136-22828846933444_470_1080.jpg",
       "photo_count": 4,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7507,80 +7795,8 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVK48w9dM-LUlpyreC96wAAQJvbr1QT/Photo_h470_w1080/84875651_3_PropertyImage1780674450168_470_1080.jpg",
       "photo_count": 20,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
-    },
-    {
-      "id": "nobroker-949b7ff1f0",
-      "status": "active",
-      "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-tiruvottiyur--chennai-for-rs-12000/8aa9ad67a12f07ca01a12f45b1502c24/detail",
-      "title": "2 BHK House for Rent  In Tiruvottiyur,",
-      "type": "independent-house",
-      "bhk": 2,
-      "rent": 12000,
-      "maintenance": null,
-      "deposit": 100000,
-      "locality": "Tiruvottiyur",
-      "address": "Independent House, , Old Well St, Sornam Nagar,  near Rishwanth Stores, Tiruvottiyur,, chennai",
-      "lat": 13.16728969083163,
-      "lon": 80.3011364270878,
-      "location_precision": "listing",
-      "road_km": 8.5,
-      "minutes_peak": 35,
-      "minutes_morning": 29,
-      "area_sqft": 600,
-      "furnishing": "unfurnished",
-      "parking": "car+bike",
-      "available_from": "immediate",
-      "posted_on": "2026-10-12",
-      "posted_at": "2026-10-12T15:45+05:30",
-      "posted_by": "owner",
-      "floor": "1 of 1",
-      "bathrooms": 2,
-      "preferred_tenants": "family",
-      "notes": "No lift · 3 yrs old",
-      "photo": null,
-      "photo_count": 0,
-      "first_seen": "2026-10-12",
-      "last_checked": "2026-11-29",
-      "missed_sweeps": 1
-    },
-    {
-      "id": "nobroker-0851d5b38c",
-      "status": "active",
-      "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-kodungaiyur-chennai-for-rs-18000/8aa990a2a0b1ede801a0b29797ae1b31/detail",
-      "title": "2 BHK House for Rent  In Kodungaiyur",
-      "type": "independent-house",
-      "bhk": 2,
-      "rent": 18000,
-      "maintenance": null,
-      "deposit": 150000,
-      "locality": "Kodungaiyur",
-      "address": "Independent House, RV Nagar near gurumurthy school, Kodungaiyur, chennai",
-      "lat": 13.140624801580104,
-      "lon": 80.24508170894028,
-      "location_precision": "listing",
-      "road_km": 8.4,
-      "minutes_peak": 35,
-      "minutes_morning": 29,
-      "area_sqft": 750,
-      "furnishing": "semi-furnished",
-      "parking": "car+bike",
-      "available_from": "immediate",
-      "posted_on": "2026-10-15",
-      "posted_at": "2026-10-15T12:15+05:30",
-      "posted_by": "owner",
-      "floor": "1 of 2",
-      "bathrooms": 2,
-      "preferred_tenants": "family",
-      "notes": "No lift · 0 yrs old",
-      "photo": "https://assets.nobroker.in/images/8aa990a2a0b1ede801a0b29797ae1b31/8aa990a2a0b1ede801a0b29797ae1b31_70579_409188_medium.jpg",
-      "photo_count": 5,
-      "first_seen": "2026-10-16",
-      "last_checked": "2026-11-29",
-      "missed_sweeps": 1
     },
     {
       "id": "nobroker-ade8a95d41",
@@ -7615,7 +7831,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-10-21",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7651,7 +7867,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9bd279b3c4939019b3c64f62a04f1/8aa9bd279b3c4939019b3c64f62a04f1_75727_579270_medium.jpg",
       "photo_count": 10,
       "first_seen": "2026-10-26",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7687,7 +7903,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f93027458e35d017462256e50100f/8a9f93027458e35d017462256e50100f_18545_650394_medium.jpg",
       "photo_count": 14,
       "first_seen": "2026-10-29",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7723,7 +7939,7 @@
       "photo": "https://apollo.olx.in/v1/files/hcbskookxra61-IN/image;s=480x360",
       "photo_count": 2,
       "first_seen": "2026-11-07",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7759,7 +7975,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f85438ca5307a018ca53cd81b04ba/8a9f85438ca5307a018ca53cd81b04ba_39770_342222_medium.jpg",
       "photo_count": 1,
       "first_seen": "2026-11-11",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7795,7 +8011,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9a99ca12e2bfc01a12e90597f3307/8aa9a99ca12e2bfc01a12e90597f3307_62881_945654_medium.jpg",
       "photo_count": 13,
       "first_seen": "2026-11-18",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7831,7 +8047,7 @@
       "photo": "https://apollo.olx.in/v1/files/4n9n6djlcmzl3-IN/image;s=480x360",
       "photo_count": 5,
       "first_seen": "2026-11-18",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7867,7 +8083,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9aaaea12e2c2301a12e9636d3344e/8aa9aaaea12e2c2301a12e9636d3344e_375054_410331_medium.jpg",
       "photo_count": 14,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7903,7 +8119,7 @@
       "photo": "https://assets.nobroker.in/images/ff8081815769a42001576a1a0b560f06/ff8081815769a42001576a1a0b560f06_72179_326549_medium.jpg",
       "photo_count": 10,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7939,7 +8155,7 @@
       "photo": "https://assets.nobroker.in/images/ff808181667bab4e01667c339ccc4c2b/ff808181667bab4e01667c339ccc4c2b_72678_medium.jpg",
       "photo_count": 10,
       "first_seen": "2026-11-23",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -7964,7 +8180,7 @@
       "area_sqft": 1000,
       "furnishing": "semi-furnished",
       "parking": "car+bike",
-      "available_from": "2026-12-01",
+      "available_from": "immediate",
       "posted_on": "2026-11-23",
       "posted_at": "2026-11-23T15:26+05:30",
       "posted_by": "owner",
@@ -7975,7 +8191,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-24",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8011,7 +8227,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f9182a081703001a0842c81fe4037/8a9f9182a081703001a0842c81fe4037_72111_29253_medium.jpg",
       "photo_count": 6,
       "first_seen": "2026-11-24",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8047,7 +8263,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f918280c8766e0180c8ef660b3880/8a9f918280c8766e0180c8ef660b3880_81176_958328_medium.jpg",
       "photo_count": 8,
       "first_seen": "2026-11-24",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8083,7 +8299,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9c4759c7f7041019c8061493a6962/8aa9c4759c7f7041019c8061493a6962_61360_856875_medium.jpg",
       "photo_count": 24,
       "first_seen": "2026-11-27",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8119,7 +8335,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f948279adec4b0179ae1591900fe2/8a9f948279adec4b0179ae1591900fe2_518587_457341_medium.jpg",
       "photo_count": 13,
       "first_seen": "2026-11-27",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8155,7 +8371,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fbc839508de300195090ce89d12b4/8a9fbc839508de300195090ce89d12b4_798649_883781_medium.jpg",
       "photo_count": 8,
       "first_seen": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8191,7 +8407,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9aa4fa166d20801a1676d755e5be1/8aa9aa4fa166d20801a1676d755e5be1_35737_744502_medium.jpg",
       "photo_count": 6,
       "first_seen": "2026-10-24",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8227,7 +8443,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVK48w9dM-LUlpyreC96wAAQJvbr1QT/Photo_h470_w1080/84896695_3_PropertyImage1780675668709_470_1080.jpg",
       "photo_count": 20,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8253,8 +8469,8 @@
       "furnishing": "semi-furnished",
       "parking": "car",
       "available_from": "immediate",
-      "posted_on": "2026-11-28",
-      "posted_at": "2026-11-28T05:15+05:30",
+      "posted_on": null,
+      "posted_at": "2026-12-01T05:15+05:30",
       "posted_by": "agent",
       "floor": "3 of 7",
       "bathrooms": 3,
@@ -8263,7 +8479,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVT89I9dshp2PsDOBOIFkfRzqK5LaU8/Photo_h470_w1080/86591871_10_0260915124807_470_1080.jpg",
       "photo_count": 12,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8288,7 +8504,7 @@
       "area_sqft": 1200,
       "furnishing": "semi-furnished",
       "parking": "car+bike",
-      "available_from": "2026-12-01",
+      "available_from": "immediate",
       "posted_on": "2026-10-12",
       "posted_at": "2026-10-12T11:18+05:30",
       "posted_by": "owner",
@@ -8299,7 +8515,7 @@
       "photo": "https://assets.nobroker.in/images/8aa99871a12e2c3101a12e98f04d37a9/8aa99871a12e2c3101a12e98f04d37a9_86498_370751_medium.jpg",
       "photo_count": 20,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8335,44 +8551,8 @@
       "photo": "https://assets.nobroker.in/images/8aa9ad67a12f07ca01a12fbbf359030a/8aa9ad67a12f07ca01a12fbbf359030a_31336_206661_medium.jpg",
       "photo_count": 3,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
-    },
-    {
-      "id": "nobroker-0491c9078e",
-      "status": "active",
-      "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-madhavaram-chennai-for-rs-28000/8aa9a00da133525901a13367ec0f06d0/detail",
-      "title": "2 BHK Villa In Evita Homes for Rent  In Madhavaram",
-      "type": "villa",
-      "bhk": 2,
-      "rent": 28000,
-      "maintenance": null,
-      "deposit": 300000,
-      "locality": "Madhavaram",
-      "address": "Evita homes, Madhavaram, chennai",
-      "lat": 13.145073184899593,
-      "lon": 80.23673154961766,
-      "location_precision": "listing",
-      "road_km": 8.9,
-      "minutes_peak": 36,
-      "minutes_morning": 30,
-      "area_sqft": 1126,
-      "furnishing": "fully-furnished",
-      "parking": "car",
-      "available_from": "immediate",
-      "posted_on": "2026-10-13",
-      "posted_at": "2026-10-13T09:30+05:30",
-      "posted_by": "owner",
-      "floor": "Ground of 5",
-      "bathrooms": 2,
-      "preferred_tenants": null,
-      "notes": "Maintenance included · Lift · 0 yrs old · East facing",
-      "photo": "https://assets.nobroker.in/images/8aa9a00da133525901a13367ec0f06d0/8aa9a00da133525901a13367ec0f06d0_87712_683258_medium.jpg",
-      "photo_count": 1,
-      "first_seen": "2026-10-13",
-      "last_checked": "2026-11-29",
-      "missed_sweeps": 1
     },
     {
       "id": "magicbricks-1ce42662b5",
@@ -8407,7 +8587,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVB48U9dM-z-jc2BaDCQji8m8mIU7Ta/Photo_h470_w1080/85863077_2_hatsAppImage20260805at14.20.521_470_1080.jpeg",
       "photo_count": 10,
       "first_seen": "2026-10-13",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8443,7 +8623,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-10-18",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8479,7 +8659,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVK48w9dc9dBxnZEw2W2fqg3saO3LSV/Photo_h470_w1080/85117779_2_hatsAppImage20260608at11.41.182_470_1080.jpeg",
       "photo_count": 6,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8515,7 +8695,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9bfec9ea6263e019ea6f5db206d5a/8aa9bfec9ea6263e019ea6f5db206d5a_8464_603910_medium.jpg",
       "photo_count": 20,
       "first_seen": "2026-10-24",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8551,7 +8731,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVP9dY9dsLsmSikpcJ8lKoVeKUMoYHE/Photo_h470_w1080/87142187_7_hatsAppImage20261028at2.29.57PM_470_1080.jpeg",
       "photo_count": 10,
       "first_seen": "2026-10-29",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8587,7 +8767,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f88838d9c11cb018d9c172e3402af/8a9f88838d9c11cb018d9c172e3402af_85860_884769_medium.jpg",
       "photo_count": 18,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8623,7 +8803,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVO-dQ9dcoiAs1Yy_iFDcQWxFdey2ek/Photo_h470_w1080/87308105_2_hatsAppImage20261109at6.40.38PM_470_1080.jpeg",
       "photo_count": 11,
       "first_seen": "2026-11-11",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8660,7 +8840,7 @@
       "photo_count": 0,
       "first_seen": "2026-11-11",
       "last_checked": "2026-11-30",
-      "missed_sweeps": 0
+      "missed_sweeps": 1
     },
     {
       "id": "magicbricks-81484ea935",
@@ -8695,7 +8875,7 @@
       "photo": "https://img.staticmb.com/mbphoto/property/cropped_images/ver2/XIwvQlc61t8ZIpanz4mAnTVO-dQ9dcvHWJgbYEZoJvbsZMkDnhRE/Photo_h470_w1080/87328643_19_hatsAppImage20261111at4.22.55PM_470_1080.jpeg",
       "photo_count": 20,
       "first_seen": "2026-11-12",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8731,7 +8911,7 @@
       "photo": "https://assets.nobroker.in/images/ff808181655c7c8901656133e41c3b20/ff808181655c7c8901656133e41c3b20_47076_598785_medium.jpg",
       "photo_count": 7,
       "first_seen": "2026-11-13",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8767,7 +8947,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f888399e8669f0199e87ddb92045f/8a9f888399e8669f0199e87ddb92045f_45512_57441_medium.jpg",
       "photo_count": 21,
       "first_seen": "2026-11-15",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8803,7 +8983,7 @@
       "photo": "https://assets.nobroker.in/images/8a9f87038df2a3ff018df2f8d2f31ab6/8a9f87038df2a3ff018df2f8d2f31ab6_67591_657590_medium.jpg",
       "photo_count": 6,
       "first_seen": "2026-11-22",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8830,7 +9010,7 @@
       "parking": "car",
       "available_from": "immediate",
       "posted_on": null,
-      "posted_at": "2026-11-30T05:11+05:30",
+      "posted_at": "2026-12-01T05:12+05:30",
       "posted_by": "owner",
       "floor": null,
       "bathrooms": 2,
@@ -8839,7 +9019,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-23",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8864,7 +9044,7 @@
       "area_sqft": 950,
       "furnishing": "semi-furnished",
       "parking": "car",
-      "available_from": "2026-12-01",
+      "available_from": "immediate",
       "posted_on": "2026-11-23",
       "posted_at": "2026-11-23T13:56+05:30",
       "posted_by": "owner",
@@ -8875,7 +9055,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b2dba207533c01a207771ea21642/8aa9b2dba207533c01a207771ea21642_3968_enhance_medium.jpg",
       "photo_count": 5,
       "first_seen": "2026-11-24",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8911,7 +9091,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fc18280308ae9018030b7c4391648/8a9fc18280308ae9018030b7c4391648_12438_955053_medium.jpg",
       "photo_count": 7,
       "first_seen": "2026-11-24",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8947,7 +9127,7 @@
       "photo": "https://assets.nobroker.in/images/8aa99fb3a211a08301a2124ef3f16c36/8aa99fb3a211a08301a2124ef3f16c36_72311_enhance_medium.jpg",
       "photo_count": 6,
       "first_seen": "2026-11-26",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -8983,7 +9163,7 @@
       "photo": "https://assets.nobroker.in/images/8a9fbe828884fdc50188853045e12dd1/8a9fbe828884fdc50188853045e12dd1_4742_296328_medium.jpg",
       "photo_count": 2,
       "first_seen": "2026-11-27",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -9019,7 +9199,7 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-27",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -9055,7 +9235,7 @@
       "photo": "https://assets.nobroker.in/images/8aa9b784a20c799701a20cba3ba92873/8aa9b784a20c799701a20cba3ba92873_18879_enhance_medium.jpg",
       "photo_count": 6,
       "first_seen": "2026-11-28",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -9091,7 +9271,79 @@
       "photo": null,
       "photo_count": 0,
       "first_seen": "2026-11-30",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
+      "missed_sweeps": 0
+    },
+    {
+      "id": "nobroker-39da883989",
+      "status": "active",
+      "source": "nobroker",
+      "source_url": "https://www.nobroker.in/property/3-bhk-apartment-for-rent-in-nungambakkam-chennai-for-rs-43000/8a9ff282877f463f01877f9a806a35de/detail",
+      "title": "3 BHK Flat In Sudharshana Apartment for Rent  In Nungambakkam",
+      "type": "apartment",
+      "bhk": 3,
+      "rent": 43000,
+      "maintenance": 3000,
+      "deposit": 250000,
+      "locality": "Nungambakkam High Road",
+      "address": "Southern Spice, Uthamar Gandhi Road, Anna Salai, Nungambakkam, Chennai, Tamil Nadu, India, Nungambakkam, chennai",
+      "lat": 13.058171,
+      "lon": 80.24734749999999,
+      "location_precision": "listing",
+      "road_km": 8.7,
+      "minutes_peak": 36,
+      "minutes_morning": 30,
+      "area_sqft": 1200,
+      "furnishing": "semi-furnished",
+      "parking": "car",
+      "available_from": "immediate",
+      "posted_on": "2026-11-30",
+      "posted_at": "2026-11-30T12:58+05:30",
+      "posted_by": "owner",
+      "floor": "Ground of 1",
+      "bathrooms": 2,
+      "preferred_tenants": "family",
+      "notes": "Rent negotiable · Maintenance included · No lift · 10 yrs old · West facing",
+      "photo": "https://assets.nobroker.in/images/8a9ff282877f463f01877f9a806a35de/8a9ff282877f463f01877f9a806a35de_15865_984297_medium.jpg",
+      "photo_count": 11,
+      "first_seen": "2026-10-24",
+      "last_checked": "2026-12-01",
+      "missed_sweeps": 0
+    },
+    {
+      "id": "magicbricks-7408dd45db",
+      "status": "active",
+      "source": "magicbricks",
+      "source_url": "https://www.magicbricks.com/propertyDetails/3-BHK-2000-Sq-ft-Multistorey-Apartment-FOR-Rent-Kilpauk-in-Chennai&id=4d423837363233393935",
+      "title": "3BHK Multistorey Apartment for Rent in Kilpauk",
+      "type": "apartment",
+      "bhk": 3,
+      "rent": 65000,
+      "maintenance": null,
+      "deposit": 520000,
+      "locality": "Kilpauk",
+      "address": null,
+      "lat": 13.0839192,
+      "lon": 80.2388421,
+      "location_precision": "approximate",
+      "road_km": 8.7,
+      "minutes_peak": 36,
+      "minutes_morning": 30,
+      "area_sqft": 2000,
+      "furnishing": "semi-furnished",
+      "parking": "car",
+      "available_from": "immediate",
+      "posted_on": null,
+      "posted_at": "2026-11-30T17:12+05:30",
+      "posted_by": "agent",
+      "floor": "2 of 2",
+      "bathrooms": 3,
+      "preferred_tenants": "any",
+      "notes": "Car parking: 2 Covered",
+      "photo": null,
+      "photo_count": 0,
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "missed_sweeps": 0
     },
     {
@@ -9635,6 +9887,42 @@
       "missed_sweeps": 2
     },
     {
+      "id": "nobroker-fda8b32c1b",
+      "status": "inactive",
+      "source": "nobroker",
+      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-muthamizh-nagar-chennai-for-rs-15000/8a9fe18383acc0410183ad5305076760/detail",
+      "title": "2 BHK House for Rent  In Muthamizh Nagar",
+      "type": "independent-house",
+      "bhk": 2,
+      "rent": 15000,
+      "maintenance": null,
+      "deposit": 100000,
+      "locality": "Tondiarpet",
+      "address": "Independent House, Bharathi Nagar  near muthukumaran college, Muthamizh Nagar, chennai",
+      "lat": 13.123385,
+      "lon": 80.292233,
+      "location_precision": "listing",
+      "road_km": 3.0,
+      "minutes_peak": 12,
+      "minutes_morning": 10,
+      "area_sqft": 1000,
+      "furnishing": "unfurnished",
+      "parking": "car+bike",
+      "available_from": "immediate",
+      "posted_on": "2026-10-14",
+      "posted_at": "2026-10-14T18:40+05:30",
+      "posted_by": "owner",
+      "floor": "1 of 1",
+      "bathrooms": 2,
+      "preferred_tenants": "any",
+      "notes": "No lift · 5 yrs old · South facing",
+      "photo": "https://assets.nobroker.in/images/8a9fe18383acc0410183ad5305076760/8a9fe18383acc0410183ad5305076760_24077_762173_medium.jpg",
+      "photo_count": 1,
+      "first_seen": "2026-10-15",
+      "last_checked": "2026-11-29",
+      "missed_sweeps": 2
+    },
+    {
       "id": "nobroker-b352484acc",
       "status": "inactive",
       "source": "nobroker",
@@ -9992,78 +10280,6 @@
       "photo_count": 0,
       "first_seen": "2026-10-12",
       "last_checked": "2026-11-01",
-      "missed_sweeps": 2
-    },
-    {
-      "id": "nobroker-f1c838abd7",
-      "status": "inactive",
-      "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-tondiarpet-chennai-for-rs-17000/8aa9bceda093bac601a0944a638565f3/detail",
-      "title": "2 BHK Flat In Thiruvalluvar Quarters for Rent  In Tondiarpet",
-      "type": "apartment",
-      "bhk": 2,
-      "rent": 17000,
-      "maintenance": 1800,
-      "deposit": 170000,
-      "locality": "Tondiarpet",
-      "address": "Seniamman Koil Street, Tondiarpet, chennai",
-      "lat": 13.1317019,
-      "lon": 80.28966710000002,
-      "location_precision": "listing",
-      "road_km": 3.8,
-      "minutes_peak": 16,
-      "minutes_morning": 13,
-      "area_sqft": 736,
-      "furnishing": "semi-furnished",
-      "parking": "car",
-      "available_from": "immediate",
-      "posted_on": "2026-10-24",
-      "posted_at": "2026-10-24T07:30+05:30",
-      "posted_by": "owner",
-      "floor": "1 of 3",
-      "bathrooms": 2,
-      "preferred_tenants": "any",
-      "notes": "Maintenance included · No lift · 10 yrs old",
-      "photo": "https://assets.nobroker.in/images/8aa9bceda093bac601a0944a638565f3/8aa9bceda093bac601a0944a638565f3_36427_278197_medium.jpg",
-      "photo_count": 9,
-      "first_seen": "2026-10-12",
-      "last_checked": "2026-10-31",
-      "missed_sweeps": 2
-    },
-    {
-      "id": "nobroker-dacbf7292e",
-      "status": "inactive",
-      "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-choolai-chennai-for-rs-30000/8aa9b031a024bde801a024f1cb01172a/detail",
-      "title": "2 BHK House for Rent  In Choolai",
-      "type": "independent-house",
-      "bhk": 2,
-      "rent": 30000,
-      "maintenance": 1000,
-      "deposit": 330000,
-      "locality": "Choolai",
-      "address": "Independent House, Tiru Narayana Guru Road,  near Choolai Post Office, Choolai, chennai",
-      "lat": 13.090030567216349,
-      "lon": 80.26502466616849,
-      "location_precision": "listing",
-      "road_km": 4.2,
-      "minutes_peak": 17,
-      "minutes_morning": 14,
-      "area_sqft": 854,
-      "furnishing": "semi-furnished",
-      "parking": "car+bike",
-      "available_from": "immediate",
-      "posted_on": "2026-10-11",
-      "posted_at": "2026-10-11T13:21+05:30",
-      "posted_by": "owner",
-      "floor": "Ground of 2",
-      "bathrooms": 2,
-      "preferred_tenants": "family",
-      "notes": "Maintenance included · Lift · 3 yrs old · North facing",
-      "photo": "https://assets.nobroker.in/images/8aa9b031a024bde801a024f1cb01172a/8aa9b031a024bde801a024f1cb01172a_54881_115794_medium.jpg",
-      "photo_count": 9,
-      "first_seen": "2026-10-12",
-      "last_checked": "2026-11-26",
       "missed_sweeps": 2
     },
     {
@@ -10640,42 +10856,6 @@
       "photo_count": 10,
       "first_seen": "2026-11-13",
       "last_checked": "2026-11-19",
-      "missed_sweeps": 2
-    },
-    {
-      "id": "nobroker-9affb88d35",
-      "status": "inactive",
-      "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-park-town-chennai-for-rs-35000/8aa9aa54a0b44ac901a0b4df72cf6cd2/detail",
-      "title": "2 BHK Flat for Rent  In Park Town",
-      "type": "apartment",
-      "bhk": 2,
-      "rent": 35000,
-      "maintenance": null,
-      "deposit": 350000,
-      "locality": "Park Town",
-      "address": "standalone building, Poonamallee High Rd, Park Town, near  Madras Medical College, Park Town, chennai",
-      "lat": 13.079813425391414,
-      "lon": 80.27229591451339,
-      "location_precision": "listing",
-      "road_km": 4.7,
-      "minutes_peak": 19,
-      "minutes_morning": 16,
-      "area_sqft": 1200,
-      "furnishing": "semi-furnished",
-      "parking": "car+bike",
-      "available_from": "immediate",
-      "posted_on": "2026-09-18",
-      "posted_at": "2026-09-18T19:50+05:30",
-      "posted_by": "owner",
-      "floor": "2 of 3",
-      "bathrooms": 2,
-      "preferred_tenants": "any",
-      "notes": "No lift · 5 yrs old",
-      "photo": null,
-      "photo_count": 0,
-      "first_seen": "2026-10-12",
-      "last_checked": "2026-10-31",
       "missed_sweeps": 2
     },
     {
@@ -11651,75 +11831,39 @@
       "missed_sweeps": 2
     },
     {
-      "id": "nobroker-a2eae41eb7",
+      "id": "nobroker-714922af62",
       "status": "inactive",
       "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-chennaiya-2nd-street-sarangapani-nagar--chennai-for-rs-22000/8aa9b484a1350a1b01a13576bb13470c/detail",
-      "title": "2 BHK House for Rent  In Chennaiya 2nd Street.sarangapani Nagar.",
+      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-21-shanthi-nagar-jamalia-nagar-jamalia-chennai-tamil-nadu-600012-india-chennai-for-rs-20000/ff808181576b697e01576b8d4b4208a3/detail",
+      "title": "2 BHK House for Rent  In 21, Shanthi Nagar, Jamalia Nagar, Jamalia, Chennai, Tamil Nadu 600012, India",
       "type": "independent-house",
       "bhk": 2,
-      "rent": 22000,
-      "maintenance": 500,
-      "deposit": 150000,
-      "locality": "Vyasarpadi",
-      "address": "Independent House, Sarangapani nagar 1st street, Madhavaram, CHENNAIYA 2nd STREET.SARANGAPANI NAGAR., chennai",
-      "lat": 13.125794233076984,
-      "lon": 80.26164279325408,
+      "rent": 20000,
+      "maintenance": null,
+      "deposit": 200000,
+      "locality": "Jamalia",
+      "address": "Independent House, Opposite to Amromed, 21, Shanthi Nagar, Jamalia Nagar, Jamalia, Chennai, Tamil Nadu 600012, India, chennai",
+      "lat": 13.106228142788822,
+      "lon": 80.24732876569033,
       "location_precision": "listing",
-      "road_km": 5.4,
-      "minutes_peak": 22,
-      "minutes_morning": 18,
+      "road_km": 5.7,
+      "minutes_peak": 23,
+      "minutes_morning": 19,
       "area_sqft": 1200,
-      "furnishing": "fully-furnished",
+      "furnishing": "unfurnished",
       "parking": "car",
-      "available_from": "immediate",
-      "posted_on": "2026-10-13",
-      "posted_at": "2026-10-13T19:20+05:30",
+      "available_from": "2026-12-01",
+      "posted_on": "2026-11-23",
+      "posted_at": "2026-11-23T13:46+05:30",
       "posted_by": "owner",
-      "floor": "Ground of 2",
+      "floor": "Ground of 1",
       "bathrooms": 2,
       "preferred_tenants": "family",
-      "notes": "Rent negotiable · Maintenance included · No lift · 5 yrs old · East facing",
-      "photo": "https://assets.nobroker.in/images/8aa9b484a1350a1b01a13576bb13470c/8aa9b484a1350a1b01a13576bb13470c_84838_938135_medium.jpg",
-      "photo_count": 4,
-      "first_seen": "2026-10-13",
-      "last_checked": "2026-10-31",
-      "missed_sweeps": 2
-    },
-    {
-      "id": "nobroker-a18c2841b4",
-      "status": "inactive",
-      "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-chintadripet-chennai-for-rs-25000/8a9f884393c01e510193c06ca0281748/detail",
-      "title": "2 BHK Flat In Chintadripet for Rent  In Chintadripet",
-      "type": "apartment",
-      "bhk": 2,
-      "rent": 25000,
-      "maintenance": 1200,
-      "deposit": 200000,
-      "locality": "Chintadripet",
-      "address": "guruvappa st near murun koil, Chintadripet, chennai",
-      "lat": 13.073120965477234,
-      "lon": 80.26904027302285,
-      "location_precision": "listing",
-      "road_km": 5.4,
-      "minutes_peak": 22,
-      "minutes_morning": 18,
-      "area_sqft": 950,
-      "furnishing": "semi-furnished",
-      "parking": "car+bike",
-      "available_from": "immediate",
-      "posted_on": "2026-10-28",
-      "posted_at": "2026-10-28T23:55+05:30",
-      "posted_by": "owner",
-      "floor": "1 of 3",
-      "bathrooms": 2,
-      "preferred_tenants": "bachelors",
-      "notes": "Maintenance included · Lift · 5 yrs old · East facing",
-      "photo": "https://assets.nobroker.in/images/8a9f884393c01e510193c06ca0281748/8a9f884393c01e510193c06ca0281748_36334_272539_medium.jpg",
-      "photo_count": 8,
-      "first_seen": "2026-10-29",
-      "last_checked": "2026-10-31",
+      "notes": "No lift · 0 yrs old · East facing",
+      "photo": "https://assets.nobroker.in/images/ff808181576b697e01576b8d4b4208a3/ff808181576b697e01576b8d4b4208a3_740328_50397_medium.jpg",
+      "photo_count": 5,
+      "first_seen": "2026-11-24",
+      "last_checked": "2026-11-29",
       "missed_sweeps": 2
     },
     {
@@ -12116,6 +12260,42 @@
       "photo_count": 13,
       "first_seen": "2026-10-12",
       "last_checked": "2026-11-01",
+      "missed_sweeps": 2
+    },
+    {
+      "id": "nobroker-f9be172508",
+      "status": "inactive",
+      "source": "nobroker",
+      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-perambur-chennai-for-rs-18000/8aa9a884a1a0584601a1a06c464e0c32/detail",
+      "title": "2 BHK Flat In Standalone Building  for Rent  In Perambur",
+      "type": "apartment",
+      "bhk": 2,
+      "rent": 18000,
+      "maintenance": 2000,
+      "deposit": 200000,
+      "locality": "Perambur",
+      "address": "Ramana Nagar,   near     Rajan Nursery And Primary School, Perambur, chennai",
+      "lat": 13.117361980582967,
+      "lon": 80.24523595346749,
+      "location_precision": "listing",
+      "road_km": 5.8,
+      "minutes_peak": 24,
+      "minutes_morning": 20,
+      "area_sqft": 860,
+      "furnishing": "semi-furnished",
+      "parking": "car+bike",
+      "available_from": "immediate",
+      "posted_on": "2026-11-03",
+      "posted_at": "2026-11-03T13:35+05:30",
+      "posted_by": "owner",
+      "floor": "3 of 3",
+      "bathrooms": 2,
+      "preferred_tenants": "family",
+      "notes": "Maintenance included · Lift · 1 yrs old",
+      "photo": null,
+      "photo_count": 0,
+      "first_seen": "2026-11-04",
+      "last_checked": "2026-11-29",
       "missed_sweeps": 2
     },
     {
@@ -13379,78 +13559,6 @@
       "missed_sweeps": 2
     },
     {
-      "id": "olx-515d43a6ea",
-      "status": "inactive",
-      "source": "olx",
-      "source_url": "https://www.olx.in/item/for-rent-houses-apartments-c1723-3-bhk-flats-apartments-2145-sq-ft-in-egmore-chennai-iid-1847853977",
-      "title": "EGMORE PRIME LOCATION FLAT FOR RENT",
-      "type": "apartment",
-      "bhk": 3,
-      "rent": 140000,
-      "maintenance": null,
-      "deposit": null,
-      "locality": "Egmore",
-      "address": null,
-      "lat": 13.072,
-      "lon": 80.257,
-      "location_precision": "approximate",
-      "road_km": 6.1,
-      "minutes_peak": 25,
-      "minutes_morning": 21,
-      "area_sqft": 2145,
-      "furnishing": "semi-furnished",
-      "parking": "car",
-      "available_from": null,
-      "posted_on": "2026-09-30",
-      "posted_at": "2026-09-30T23:24+05:30",
-      "posted_by": "agent",
-      "floor": null,
-      "bathrooms": 3,
-      "preferred_tenants": null,
-      "notes": "2 car parks · Move-in date not stated on OLX, ask the poster",
-      "photo": "https://apollo.olx.in/v1/files/e2sp83hw1tgd-IN/image;s=480x360",
-      "photo_count": 1,
-      "first_seen": "2026-10-12",
-      "last_checked": "2026-10-31",
-      "missed_sweeps": 2
-    },
-    {
-      "id": "nobroker-8f3aabddbb",
-      "status": "inactive",
-      "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/3-bhk-apartment-for-rent-in-dharmaprakash-kalyana-mandapam-chennai-for-rs-40000/8a9ff0828514989a018514b1aeca0eda/detail",
-      "title": "3 BHK Flat In Arihant Apartment, Purasawalkam  for Rent  In Dharmaprakash Kalyana Mandapam",
-      "type": "apartment",
-      "bhk": 3,
-      "rent": 40000,
-      "maintenance": 2500,
-      "deposit": 300000,
-      "locality": "Purasaiwakkam",
-      "address": "22, raja annamalai rd, opposit.dharma prakash kalyan madapam, , Dharmaprakash Kalyana Mandapam, chennai",
-      "lat": 13.0801173,
-      "lon": 80.25388439999999,
-      "location_precision": "listing",
-      "road_km": 6.4,
-      "minutes_peak": 26,
-      "minutes_morning": 22,
-      "area_sqft": 1350,
-      "furnishing": "fully-furnished",
-      "parking": "car+bike",
-      "available_from": "immediate",
-      "posted_on": "2026-10-11",
-      "posted_at": "2026-10-11T14:55+05:30",
-      "posted_by": "owner",
-      "floor": "3 of 3",
-      "bathrooms": 2,
-      "preferred_tenants": "family",
-      "notes": "Maintenance included · No lift · 10 yrs old",
-      "photo": "https://assets.nobroker.in/images/8a9ff0828514989a018514b1aeca0eda/8a9ff0828514989a018514b1aeca0eda_473547_382613_medium.jpg",
-      "photo_count": 10,
-      "first_seen": "2026-10-12",
-      "last_checked": "2026-11-26",
-      "missed_sweeps": 2
-    },
-    {
       "id": "nobroker-eaa59178ee",
       "status": "inactive",
       "source": "nobroker",
@@ -14387,6 +14495,42 @@
       "missed_sweeps": 2
     },
     {
+      "id": "olx-dd5182c8ff",
+      "status": "inactive",
+      "source": "olx",
+      "source_url": "https://www.olx.in/item/for-rent-houses-apartments-c1723-3-bhk-flats-apartments-1100-sq-ft-in-perambur-chennai-iid-1860336236",
+      "title": "Mpl real estate",
+      "type": "apartment",
+      "bhk": 3,
+      "rent": 35000,
+      "maintenance": 2500,
+      "deposit": null,
+      "locality": "Perambur",
+      "address": null,
+      "lat": 13.111,
+      "lon": 80.24,
+      "location_precision": "approximate",
+      "road_km": 7.0,
+      "minutes_peak": 29,
+      "minutes_morning": 24,
+      "area_sqft": 1100,
+      "furnishing": "semi-furnished",
+      "parking": "car",
+      "available_from": null,
+      "posted_on": "2026-11-21",
+      "posted_at": "2026-11-21T20:28+05:30",
+      "posted_by": "agent",
+      "floor": "3 of 3",
+      "bathrooms": 3,
+      "preferred_tenants": "family",
+      "notes": "1 car park · Move-in date not stated on OLX, ask the poster",
+      "photo": "https://apollo.olx.in/v1/files/ztfcxvvtnwdr1-IN/image;s=480x360",
+      "photo_count": 7,
+      "first_seen": "2026-10-31",
+      "last_checked": "2026-11-29",
+      "missed_sweeps": 2
+    },
+    {
       "id": "magicbricks-0d26bd096f",
       "status": "inactive",
       "source": "magicbricks",
@@ -14456,42 +14600,6 @@
       "photo_count": 12,
       "first_seen": "2026-10-12",
       "last_checked": "2026-11-26",
-      "missed_sweeps": 2
-    },
-    {
-      "id": "nobroker-2aaf393d4a",
-      "status": "inactive",
-      "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-kodungaiyur-chennai-for-rs-22000/8aa9a73aa110248901a11082cdfd4079/detail",
-      "title": "2 BHK House for Rent  In Kodungaiyur",
-      "type": "independent-house",
-      "bhk": 2,
-      "rent": 22000,
-      "maintenance": null,
-      "deposit": 100000,
-      "locality": "Kodungaiyur",
-      "address": "Independent House, Teacher's Colony near TNTJ KODUNGAIYUR, Kodungaiyur, chennai",
-      "lat": 13.131296700759686,
-      "lon": 80.24669705712896,
-      "location_precision": "listing",
-      "road_km": 7.1,
-      "minutes_peak": 29,
-      "minutes_morning": 24,
-      "area_sqft": 800,
-      "furnishing": "semi-furnished",
-      "parking": "car+bike",
-      "available_from": "immediate",
-      "posted_on": "2026-10-10",
-      "posted_at": "2026-10-10T15:04+05:30",
-      "posted_by": "owner",
-      "floor": "Ground of 1",
-      "bathrooms": 2,
-      "preferred_tenants": "family",
-      "notes": "No lift · 1 yrs old",
-      "photo": null,
-      "photo_count": 0,
-      "first_seen": "2026-11-08",
-      "last_checked": "2026-11-25",
       "missed_sweeps": 2
     },
     {
@@ -14855,42 +14963,6 @@
       "missed_sweeps": 2
     },
     {
-      "id": "nobroker-d11a49a18e",
-      "status": "inactive",
-      "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-ayanavaram-chennai-for-rs-9000/8aa9a0019f9d57a5019f9e23409f2ed1/detail",
-      "title": "2 BHK House for Rent  In Ayanavaram",
-      "type": "independent-house",
-      "bhk": 2,
-      "rent": 9000,
-      "maintenance": null,
-      "deposit": 40000,
-      "locality": "Purasaiwakkam",
-      "address": "Independent House, near G5 Secretariat Colony Police Station, Ayanavaram, chennai",
-      "lat": 13.091328150012805,
-      "lon": 80.24528889325408,
-      "location_precision": "listing",
-      "road_km": 7.1,
-      "minutes_peak": 29,
-      "minutes_morning": 24,
-      "area_sqft": 750,
-      "furnishing": "unfurnished",
-      "parking": "car+bike",
-      "available_from": "immediate",
-      "posted_on": "2026-09-20",
-      "posted_at": "2026-09-20T09:33+05:30",
-      "posted_by": "owner",
-      "floor": "Ground of 1",
-      "bathrooms": 2,
-      "preferred_tenants": "family",
-      "notes": "No lift · 5 yrs old",
-      "photo": "https://assets.nobroker.in/images/8aa9a0019f9d57a5019f9e23409f2ed1/8aa9a0019f9d57a5019f9e23409f2ed1_14038_206225_medium.jpg",
-      "photo_count": 2,
-      "first_seen": "2026-10-12",
-      "last_checked": "2026-10-31",
-      "missed_sweeps": 2
-    },
-    {
       "id": "nobroker-6e061f4b46",
       "status": "inactive",
       "source": "nobroker",
@@ -15212,42 +15284,6 @@
       "photo_count": 18,
       "first_seen": "2026-10-26",
       "last_checked": "2026-11-01",
-      "missed_sweeps": 2
-    },
-    {
-      "id": "nobroker-c7792b5ed4",
-      "status": "inactive",
-      "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/3-bhk-apartment-for-rent-in--ayanavaram-chennai-for-rs-30000/8aa9d9a79db94bf9019dbac1dd6829b5/detail",
-      "title": "3 BHK Flat In Rc Heritage for Rent  In  Ayanavaram",
-      "type": "apartment",
-      "bhk": 3,
-      "rent": 30000,
-      "maintenance": 4000,
-      "deposit": 200000,
-      "locality": "Ayanavaram",
-      "address": "Anderson street,,  Ayanavaram, chennai",
-      "lat": 13.100197153109182,
-      "lon": 80.24138297885656,
-      "location_precision": "listing",
-      "road_km": 7.4,
-      "minutes_peak": 30,
-      "minutes_morning": 25,
-      "area_sqft": 1150,
-      "furnishing": "semi-furnished",
-      "parking": "car",
-      "available_from": "immediate",
-      "posted_on": "2026-10-12",
-      "posted_at": "2026-10-12T09:41+05:30",
-      "posted_by": "owner",
-      "floor": "Ground of 3",
-      "bathrooms": 3,
-      "preferred_tenants": "family",
-      "notes": "Maintenance included · Lift · 10 yrs old · East facing",
-      "photo": "https://assets.nobroker.in/images/8aa9d9a79db94bf9019dbac1dd6829b5/8aa9d9a79db94bf9019dbac1dd6829b5_49571_995872_medium.jpg",
-      "photo_count": 15,
-      "first_seen": "2026-10-12",
-      "last_checked": "2026-10-31",
       "missed_sweeps": 2
     },
     {
@@ -15715,42 +15751,6 @@
       "photo": "https://assets.nobroker.in/images/8a9fb88499ccef240199cd38c3431b40/8a9fb88499ccef240199cd38c3431b40_95534_28147_medium.jpg",
       "photo_count": 7,
       "first_seen": "2026-10-12",
-      "last_checked": "2026-11-05",
-      "missed_sweeps": 2
-    },
-    {
-      "id": "nobroker-e14b676c1b",
-      "status": "inactive",
-      "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in--kodungaiyur-chennai-for-rs-15000/8a9f8c839212f71101921328647512e8/detail",
-      "title": "2 BHK House for Rent  In  Kodungaiyur",
-      "type": "independent-house",
-      "bhk": 2,
-      "rent": 15000,
-      "maintenance": null,
-      "deposit": 100000,
-      "locality": "Kodungaiyur",
-      "address": "Independent House, Muthamizh Nagar, Near F.E.S. Matriculation Higher Secondary School,  Kodungaiyur, chennai",
-      "lat": 13.13559014153966,
-      "lon": 80.25138252702284,
-      "location_precision": "listing",
-      "road_km": 7.6,
-      "minutes_peak": 31,
-      "minutes_morning": 26,
-      "area_sqft": 800,
-      "furnishing": "unfurnished",
-      "parking": "car+bike",
-      "available_from": "2026-12-20",
-      "posted_on": "2026-10-21",
-      "posted_at": "2026-10-21T10:25+05:30",
-      "posted_by": "owner",
-      "floor": "Ground of 1",
-      "bathrooms": 2,
-      "preferred_tenants": "family",
-      "notes": "No lift · 5 yrs old",
-      "photo": null,
-      "photo_count": 0,
-      "first_seen": "2026-10-22",
       "last_checked": "2026-11-05",
       "missed_sweeps": 2
     },
@@ -18635,39 +18635,75 @@
       "missed_sweeps": 2
     },
     {
-      "id": "nobroker-ab2fb000d2",
+      "id": "nobroker-949b7ff1f0",
       "status": "inactive",
       "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/3-bhk-apartment-for-rent-in--kilpauk-chennai-for-rs-45000/8aa984aa9a5e6a26019a5ead19c41af3/detail",
-      "title": "3 BHK Flat In Vedapudi Tranquil for Rent  In  Kilpauk",
-      "type": "apartment",
-      "bhk": 3,
-      "rent": 45000,
-      "maintenance": 4000,
-      "deposit": 350000,
-      "locality": "Kilpauk",
-      "address": "Alagappa Nagar near Lifeline Multispeciality Hospitals,  Kilpauk, chennai",
-      "lat": 13.078118957545733,
-      "lon": 80.23370679457163,
+      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-tiruvottiyur--chennai-for-rs-12000/8aa9ad67a12f07ca01a12f45b1502c24/detail",
+      "title": "2 BHK House for Rent  In Tiruvottiyur,",
+      "type": "independent-house",
+      "bhk": 2,
+      "rent": 12000,
+      "maintenance": null,
+      "deposit": 100000,
+      "locality": "Tiruvottiyur",
+      "address": "Independent House, , Old Well St, Sornam Nagar,  near Rishwanth Stores, Tiruvottiyur,, chennai",
+      "lat": 13.16728969083163,
+      "lon": 80.3011364270878,
       "location_precision": "listing",
-      "road_km": 8.3,
-      "minutes_peak": 34,
-      "minutes_morning": 28,
-      "area_sqft": 1200,
+      "road_km": 8.5,
+      "minutes_peak": 35,
+      "minutes_morning": 29,
+      "area_sqft": 600,
       "furnishing": "unfurnished",
-      "parking": "car",
-      "available_from": "2026-11-15",
-      "posted_on": "2026-10-23",
-      "posted_at": "2026-10-23T17:25+05:30",
+      "parking": "car+bike",
+      "available_from": "immediate",
+      "posted_on": "2026-10-12",
+      "posted_at": "2026-10-12T15:45+05:30",
       "posted_by": "owner",
-      "floor": "1 of 4",
+      "floor": "1 of 1",
       "bathrooms": 2,
       "preferred_tenants": "family",
-      "notes": "Maintenance included · Lift · 5 yrs old · East facing",
-      "photo": "https://assets.nobroker.in/images/8aa984aa9a5e6a26019a5ead19c41af3/8aa984aa9a5e6a26019a5ead19c41af3_5976_628653_medium.jpg",
+      "notes": "No lift · 3 yrs old",
+      "photo": null,
+      "photo_count": 0,
+      "first_seen": "2026-10-12",
+      "last_checked": "2026-11-29",
+      "missed_sweeps": 2
+    },
+    {
+      "id": "nobroker-0851d5b38c",
+      "status": "inactive",
+      "source": "nobroker",
+      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-kodungaiyur-chennai-for-rs-18000/8aa990a2a0b1ede801a0b29797ae1b31/detail",
+      "title": "2 BHK House for Rent  In Kodungaiyur",
+      "type": "independent-house",
+      "bhk": 2,
+      "rent": 18000,
+      "maintenance": null,
+      "deposit": 150000,
+      "locality": "Kodungaiyur",
+      "address": "Independent House, RV Nagar near gurumurthy school, Kodungaiyur, chennai",
+      "lat": 13.140624801580104,
+      "lon": 80.24508170894028,
+      "location_precision": "listing",
+      "road_km": 8.4,
+      "minutes_peak": 35,
+      "minutes_morning": 29,
+      "area_sqft": 750,
+      "furnishing": "semi-furnished",
+      "parking": "car+bike",
+      "available_from": "immediate",
+      "posted_on": "2026-10-15",
+      "posted_at": "2026-10-15T12:15+05:30",
+      "posted_by": "owner",
+      "floor": "1 of 2",
+      "bathrooms": 2,
+      "preferred_tenants": "family",
+      "notes": "No lift · 0 yrs old",
+      "photo": "https://assets.nobroker.in/images/8aa990a2a0b1ede801a0b29797ae1b31/8aa990a2a0b1ede801a0b29797ae1b31_70579_409188_medium.jpg",
       "photo_count": 5,
-      "first_seen": "2026-10-24",
-      "last_checked": "2026-10-31",
+      "first_seen": "2026-10-16",
+      "last_checked": "2026-11-29",
       "missed_sweeps": 2
     },
     {
@@ -19427,6 +19463,42 @@
       "missed_sweeps": 2
     },
     {
+      "id": "nobroker-0491c9078e",
+      "status": "inactive",
+      "source": "nobroker",
+      "source_url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-madhavaram-chennai-for-rs-28000/8aa9a00da133525901a13367ec0f06d0/detail",
+      "title": "2 BHK Villa In Evita Homes for Rent  In Madhavaram",
+      "type": "villa",
+      "bhk": 2,
+      "rent": 28000,
+      "maintenance": null,
+      "deposit": 300000,
+      "locality": "Madhavaram",
+      "address": "Evita homes, Madhavaram, chennai",
+      "lat": 13.145073184899593,
+      "lon": 80.23673154961766,
+      "location_precision": "listing",
+      "road_km": 8.9,
+      "minutes_peak": 36,
+      "minutes_morning": 30,
+      "area_sqft": 1126,
+      "furnishing": "fully-furnished",
+      "parking": "car",
+      "available_from": "immediate",
+      "posted_on": "2026-10-13",
+      "posted_at": "2026-10-13T09:30+05:30",
+      "posted_by": "owner",
+      "floor": "Ground of 5",
+      "bathrooms": 2,
+      "preferred_tenants": null,
+      "notes": "Maintenance included · Lift · 0 yrs old · East facing",
+      "photo": "https://assets.nobroker.in/images/8aa9a00da133525901a13367ec0f06d0/8aa9a00da133525901a13367ec0f06d0_87712_683258_medium.jpg",
+      "photo_count": 1,
+      "first_seen": "2026-10-13",
+      "last_checked": "2026-11-29",
+      "missed_sweeps": 2
+    },
+    {
       "id": "nobroker-2ecc57bbd2",
       "status": "inactive",
       "source": "nobroker",
@@ -19532,42 +19604,6 @@
       "photo_count": 2,
       "first_seen": "2026-10-28",
       "last_checked": "2026-11-26",
-      "missed_sweeps": 2
-    },
-    {
-      "id": "nobroker-39da883989",
-      "status": "inactive",
-      "source": "nobroker",
-      "source_url": "https://www.nobroker.in/property/3-bhk-apartment-for-rent-in-nungambakkam-chennai-for-rs-43000/8a9ff282877f463f01877f9a806a35de/detail",
-      "title": "3 BHK Flat In Sudharshana Apartment for Rent  In Nungambakkam",
-      "type": "apartment",
-      "bhk": 3,
-      "rent": 43000,
-      "maintenance": 3000,
-      "deposit": 250000,
-      "locality": "Nungambakkam High Road",
-      "address": "Southern Spice, Uthamar Gandhi Road, Anna Salai, Nungambakkam, Chennai, Tamil Nadu, India, Nungambakkam, chennai",
-      "lat": 13.058171,
-      "lon": 80.24734749999999,
-      "location_precision": "listing",
-      "road_km": 8.7,
-      "minutes_peak": 36,
-      "minutes_morning": 30,
-      "area_sqft": 1200,
-      "furnishing": "semi-furnished",
-      "parking": "car",
-      "available_from": "2026-12-01",
-      "posted_on": "2026-10-23",
-      "posted_at": "2026-10-23T12:05+05:30",
-      "posted_by": "owner",
-      "floor": "Ground of 1",
-      "bathrooms": 2,
-      "preferred_tenants": "family",
-      "notes": "Rent negotiable · Maintenance included · No lift · 10 yrs old · West facing",
-      "photo": "https://assets.nobroker.in/images/8a9ff282877f463f01877f9a806a35de/8a9ff282877f463f01877f9a806a35de_15865_984297_medium.jpg",
-      "photo_count": 11,
-      "first_seen": "2026-10-24",
-      "last_checked": "2026-11-25",
       "missed_sweeps": 2
     },
     {
@@ -20216,42 +20252,6 @@
       "photo_count": 1,
       "first_seen": "2026-10-12",
       "last_checked": "2026-11-01",
-      "missed_sweeps": 2
-    },
-    {
-      "id": "olx-1d2735652b",
-      "status": "inactive",
-      "source": "olx",
-      "source_url": "https://www.olx.in/item/for-rent-houses-apartments-c1723-2-bhk-flats-apartments-750-sq-ft-in-ponniammanmedu-chennai-iid-1857362048",
-      "title": "Nice building",
-      "type": "apartment",
-      "bhk": 2,
-      "rent": 15000,
-      "maintenance": 2000,
-      "deposit": null,
-      "locality": "Ponniammanmedu",
-      "address": null,
-      "lat": 13.133,
-      "lon": 80.229,
-      "location_precision": "approximate",
-      "road_km": 8.7,
-      "minutes_peak": 36,
-      "minutes_morning": 29,
-      "area_sqft": 750,
-      "furnishing": null,
-      "parking": "car",
-      "available_from": null,
-      "posted_on": "2026-10-28",
-      "posted_at": "2026-10-28T13:08+05:30",
-      "posted_by": "owner",
-      "floor": "1 of 4",
-      "bathrooms": 2,
-      "preferred_tenants": "family",
-      "notes": "1 car park · Move-in date not stated on OLX, ask the poster",
-      "photo": "https://apollo.olx.in/v1/files/aw6ygfee6axa2-IN/image;s=480x360",
-      "photo_count": 9,
-      "first_seen": "2026-10-12",
-      "last_checked": "2026-10-31",
       "missed_sweeps": 2
     }
   ]
