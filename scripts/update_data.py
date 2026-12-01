@@ -96,7 +96,7 @@ def reject_reason(p):
         return "no car parking"
     if p.get("type") not in TYPES:
         return f"unknown type {p.get('type')!r}"
-    if not isinstance(p.get("rent"), int) or not 3000 <= p["rent"] <= 1_000_000:
+    if not isinstance(p.get("rent"), int) or not 3000 <= p["rent"] <= 500_000:  # larger figures are lease or sale amounts
         return f"bad rent {p.get('rent')!r}"
     af = p.get("available_from")
     if af is None:
