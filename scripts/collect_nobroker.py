@@ -28,7 +28,7 @@ BHK = {"BHK2": 2, "BHK3": 3}
 # NoBroker drops listings with no geocoded address onto generic pins and then
 # appends that pin's reverse-geocoded address to the owner's address.
 PLACEHOLDER_PINS = [(13.0834478, 80.2685457), (13.0826802, 80.2707184), (13.0830589, 80.2690060),
-                    (13.123573, 80.262455)]
+                    (13.123573, 80.262455), (13.08441, 80.26928)]
 SHARED_PIN_MIN = 3  # a pin used by this many listings with different localities is a placeholder too
 SHARING = re.compile(r"\d+\s*(bachelors?|persons?|people|members|boys|girls)\s*(can|could|will)?\s*(stay|share)"
                      r"|\bsharing\b|per\s*(head|bed|person)", re.I)
